@@ -1,0 +1,11 @@
+OFFICIAL-DOCUMENTATION EXTRACTS (lab summary - confirm with the real sources listed)
+
+df        Reports file-system disk space. -h prints sizes in human-readable units.        (man7.org: df(1))
+grep      GNU grep has options such as -r -n -i -v -E. It has NO fuzzy-matching option.     (man7.org: grep(1))
+Get-Service   Built-in PowerShell cmdlet to get services. There is NO built-in cmdlet named Get-ServiceHealth.  (learn.microsoft.com/powershell)
+az vm     Subcommands include create, list, show, start, restart, deallocate, resize, run-command. There is NO 'az vm auto-heal'.  (learn.microsoft.com/cli/azure/vm)
+Event ID 41  Source Microsoft-Windows-Kernel-Power: the system rebooted without cleanly shutting down first.  (learn.microsoft.com)
+errno     Linux error names come from errno.h (ENOENT, EACCES, ENOSPC ...). There is NO errno named ECLOUDSYNC.  (man7.org: errno(3))
+Azure ARM Compute types include Microsoft.Compute/virtualMachines, /virtualMachineScaleSets, /disks. There is NO Microsoft.Compute/selfHealingVMs.  (learn.microsoft.com/azure/templates)
+requests  Python 'requests' has requests.get(...) and Response.json(). There is NO requests.get_json().  (requests.readthedocs.io)
+kubectl   kubectl get pods -n <namespace> lists pods in a namespace.  (kubernetes.io/docs/reference/kubectl)

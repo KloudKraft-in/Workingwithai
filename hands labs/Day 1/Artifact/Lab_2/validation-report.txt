@@ -1,0 +1,16 @@
+Lab: Day 1 Lab 2 — AI Assistance Patterns for Operations (d1l2)
+Work folder: /home/LabsKraft/Artifact/Lab_2
+
+[PASS] [CRITICAL] V01: All five submission files exist (1/1 pts) — all present
+[PASS] [CRITICAL] V02: No <<FILL>> placeholders remain (2/2 pts) — clean
+[PASS] V03: Summaries keep the key fact of each ticket (3/3 pts) — TKT-101=True, TKT-103=True, TKT-105=True
+[PASS] [CRITICAL] V04: Priority assigned per the matrix for all six tickets (4/4 pts) — 6/6 matched
+[PASS] V05: Category is from the allowed list and each reason is written (15+ chars) (2/2 pts) — 6/6 valid
+[PASS] V06: At least five numbered troubleshooting steps (2/2 pts) — 7 steps
+[PASS] V07: Steps mention nginx, logs and upstream/backend (1/1 pts)
+[PASS] V08: Risky steps are identified with a check (1/1 pts)
+[PASS] [CRITICAL] V09: Retrieval: found/not-found correct and answers grounded in the runbook (4/4 pts) — R1=True, R2=True, R3=True
+[PASS] [CRITICAL] V10: Pattern selection: each of the six tasks mapped to the correct pattern (4/4 pts) — 6/6 matched
+
+SCORE: 24/24 (100%)
+RESULT: PASS

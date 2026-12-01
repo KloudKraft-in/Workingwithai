@@ -1,0 +1,2 @@
+INCIDENT 2105 (for W5)
+Payment service degraded from 14:10 to 14:40 (card payments failing for about 30 percent of customers). Cause: bad release. Fixed by rollback at 14:35, monitoring confirmed at 14:40. No data loss. Next update 16:00.

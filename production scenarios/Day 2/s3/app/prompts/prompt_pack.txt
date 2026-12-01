@@ -1,0 +1,19 @@
+PROMPT PACK - PRD-INC-203  (Foundry Chat Playground; fictitious data)
+
+PART 1 - STRUCTURED OUTPUT   System message: app/foundry/system_message_structured.txt
+U1 (JSON):   Using ONLY the facts below, return ONE JSON object that follows this schema: <paste app/schemas/incident_report.schema.json>. Return raw JSON only, no code fences.  <paste app/incident/incident_facts.md>
+             -> save the JSON as work/incident_report.json
+U2 (Markdown): Using ONLY the facts below write a Markdown RCA report with exactly these headings: Summary, Impact, Timeline, Root Cause, Resolution, Prevention. The Timeline is a bullet list with times.  <facts>
+             -> save as work/rca_report.md
+U3 (Table):  Create a Markdown table troubleshooting checklist for 'checkout errors after a certificate problem' with columns: Step | Check | Command | Expected result | Risk (LOW, MEDIUM or HIGH). 6 to 8 rows. Only use commands you are certain exist.
+             -> save as work/troubleshooting_table.md
+
+PART 2 - FEW-SHOT CLASSIFICATION
+Z (zero-shot): system message app/foundry/system_message_zeroshot.txt, user message = the rules + app/tickets/tickets_batch.csv.  Save the reply as work/classification_zeroshot.csv (header ticket_id,predicted).
+F (few-shot):  complete app/foundry/system_message_fewshot_starter.txt (one positive, one negative, one counter example), run the same user message. Save as work/classification_fewshot.csv.
+
+
+CHAT LOG (required) - record every exchange in work/chat_log.md
+Exchanges: E1 Foundry - Structured JSON output; E2 Foundry - Markdown RCA report; E3 Foundry - Temperature comparison
+For each: PROMPT: (what you sent), RESPONSE: (the full reply), REVIEW: accept|edit|reject + reason.
+Foundry exchanges also need SYSTEM:, SETTINGS: (deployment=, temperature=, max_tokens=) and TOKENS: (prompt=, completion=). Use temperature 0.2 / max 800, except the temperature-comparison exchange: 1.0.

@@ -1,0 +1,3 @@
+KB-303  TLS certificate expiry
+Symptom: handshake failures.
+Action: renew and reload.

@@ -1,0 +1,67 @@
+{
+  "ticket": "PRD-INC-201",
+  "participant": "<<YOUR_NAME>>",
+  "anatomy": {
+    "W1": {
+      "missing": [
+        "<<FILL: components missing from this prompt, from: instruction, context, constraints, examples, outputFormat, verification>>"
+      ]
+    },
+    "W2": {
+      "missing": [
+        "<<FILL: components missing from this prompt, from: instruction, context, constraints, examples, outputFormat, verification>>"
+      ]
+    },
+    "W3": {
+      "missing": [
+        "<<FILL: components missing from this prompt, from: instruction, context, constraints, examples, outputFormat, verification>>"
+      ]
+    },
+    "W4": {
+      "missing": [
+        "<<FILL: components missing from this prompt, from: instruction, context, constraints, examples, outputFormat, verification>>"
+      ]
+    },
+    "W5": {
+      "missing": [
+        "<<FILL: components missing from this prompt, from: instruction, context, constraints, examples, outputFormat, verification>>"
+      ]
+    }
+  },
+  "breakdownW2": {
+    "instruction": "<<FILL: the words of W2 that act as this component, or the single word MISSING>>",
+    "context": "<<FILL: the words of W2 that act as this component, or the single word MISSING>>",
+    "constraints": "<<FILL: the words of W2 that act as this component, or the single word MISSING>>",
+    "examples": "<<FILL: the words of W2 that act as this component, or the single word MISSING>>",
+    "outputFormat": "<<FILL: the words of W2 that act as this component, or the single word MISSING>>",
+    "verification": "<<FILL: the words of W2 that act as this component, or the single word MISSING>>"
+  },
+  "componentImportance": {
+    "instruction": "<<FILL: one sentence - what goes wrong in an operations answer when this component is missing?>>",
+    "context": "<<FILL: one sentence - what goes wrong in an operations answer when this component is missing?>>",
+    "constraints": "<<FILL: one sentence - what goes wrong in an operations answer when this component is missing?>>",
+    "examples": "<<FILL: one sentence - what goes wrong in an operations answer when this component is missing?>>",
+    "outputFormat": "<<FILL: one sentence - what goes wrong in an operations answer when this component is missing?>>",
+    "verification": "<<FILL: one sentence - what goes wrong in an operations answer when this component is missing?>>"
+  },
+  "rewrites": {
+    "W1": "<<FILL: your CRISP prompt - five lines: Context: / Role: / Instruction: / Specifics: / Proof:>>",
+    "W2": "<<FILL: your CRISP prompt - five lines: Context: / Role: / Instruction: / Specifics: / Proof:>>",
+    "W3": "<<FILL: your CRISP prompt - five lines: Context: / Role: / Instruction: / Specifics: / Proof:>>",
+    "W4": "<<FILL: your CRISP prompt - five lines: Context: / Role: / Instruction: / Specifics: / Proof:>>",
+    "W5": "<<FILL: your CRISP prompt - five lines: Context: / Role: / Instruction: / Specifics: / Proof:>>"
+  },
+  "useCasePrompts": {
+    "ticketAnalysis": "<<FILL: a CRISP prompt (five labelled lines) for this use case>>",
+    "logInvestigation": "<<FILL: a CRISP prompt (five labelled lines) for this use case>>",
+    "incidentResponse": "<<FILL: a CRISP prompt (five labelled lines) for this use case>>"
+  },
+  "copilotComparison": {
+    "weakPromptId": "W1",
+    "weakResponseExcerpt": "<<FILL: 2-3 lines of Copilot's answer to the weak prompt>>",
+    "weakScore": "<<FILL: 1-5>>",
+    "crispResponseExcerpt": "<<FILL: 2-3 lines of Copilot's answer to your CRISP rewrite>>",
+    "crispScore": "<<FILL: 1-5>>",
+    "whyBetter": "<<FILL: which CRISP parts made the answer better? (12+ words)>>"
+  }
+}

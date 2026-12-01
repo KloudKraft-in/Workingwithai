@@ -1,0 +1,13 @@
+V01 All six submission files exist: PASS (1/1)
+V02 No <<FILL>> placeholders remain: PASS (2/2)
+V03 Zero-shot file has ten rows with allowed categories: PASS (2/2)
+V04 Few-shot file has ten rows with allowed categories: PASS (2/2)
+V05 Few-shot accuracy is at least 80% against organisation rules: PASS (4/4) - 8/10
+V06 Reported correct counts match what your two files really score: PASS (3/3)
+V07 Comparison explains before/after and the biggest fix: PASS (2/2)
+V08 Three prompt versions written; versions 2 and 3 state the feedback applied: PASS (3/3)
+V09 Version 3 is audience-aware, formatted and asks for verification: PASS (3/3)
+V10 Refinement log: three iterations with changes and observations: PASS (2/2)
+V11 Scores never go down and version 3 beats version 1: PASS (2/2) - scores=[2, 3, 5]
+SCORE: 100% (26/26)
+RESULT: PASS

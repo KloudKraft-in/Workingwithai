@@ -1,0 +1,27 @@
+PROMPT PACK - PRD-INC-101  (paste ONE prompt at a time into Copilot; start a NEW chat for P1 each run)
+All data in this lab is fictitious. Never paste real company data.
+
+P1 - TOKEN EXPERIMENT (run it THREE times, New chat each time)
+Complete this sentence with the most likely next 6 words and nothing else:
+"The web server returned HTTP 5"
+
+P2 - SUMMARIZATION
+Summarize the ticket thread below in exactly three sentences for a business stakeholder. Mention the affected system, the impact and the current status.
+<paste app/tickets/ticket_thread_TKT-1003.txt>
+
+P3 - CLASSIFICATION
+Classify each ticket below by priority (P1-P4) and category using the matrix. Reply as a table: ticket_id | priority | category.
+<paste app/tickets/priority_matrix.txt and app/tickets/ticket_queue.csv>
+
+P4 - GENERATION
+Write five numbered first-response troubleshooting steps for a Linux 'disk usage above 90 percent' alert on an application server. Mark which steps are read-only.
+
+P5 - RETRIEVAL (use ONLY the text I paste)
+Using only the knowledge articles below, which article explains how to rotate a TLS certificate on the orders gateway? Give the article id and copy one exact line from it. If no article matches, say NOT FOUND.
+<paste all four files from app/kb/>
+
+
+CHAT LOG (required) - record every exchange in work/chat_log.md
+Exchanges: E1 Copilot - Token experiment run 1; E2 Copilot - Token experiment run 2; E3 Copilot - Summarize the ticket thread; E4 Copilot - Classify the ticket queue; E5 Copilot - Retrieve from the KB only; E6 Copilot - Challenge the answer (follow-up)
+For each: PROMPT: (what you sent), RESPONSE: (the full reply), REVIEW: accept|edit|reject + reason.
+Follow-up exchanges need FOLLOW-UP-OF: E<number>.

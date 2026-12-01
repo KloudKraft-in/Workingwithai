@@ -1,0 +1,7 @@
+prompt_id,instruction,context,constraints,examples,output_format,verification
+W1,<<FILL Y/N>>,<<FILL Y/N>>,<<FILL Y/N>>,<<FILL Y/N>>,<<FILL Y/N>>,<<FILL Y/N>>
+W2,<<FILL Y/N>>,<<FILL Y/N>>,<<FILL Y/N>>,<<FILL Y/N>>,<<FILL Y/N>>,<<FILL Y/N>>
+W3,<<FILL Y/N>>,<<FILL Y/N>>,<<FILL Y/N>>,<<FILL Y/N>>,<<FILL Y/N>>,<<FILL Y/N>>
+W4,<<FILL Y/N>>,<<FILL Y/N>>,<<FILL Y/N>>,<<FILL Y/N>>,<<FILL Y/N>>,<<FILL Y/N>>
+W5,<<FILL Y/N>>,<<FILL Y/N>>,<<FILL Y/N>>,<<FILL Y/N>>,<<FILL Y/N>>,<<FILL Y/N>>
+W6,<<FILL Y/N>>,<<FILL Y/N>>,<<FILL Y/N>>,<<FILL Y/N>>,<<FILL Y/N>>,<<FILL Y/N>>

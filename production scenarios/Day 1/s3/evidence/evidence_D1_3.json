@@ -1,0 +1,29 @@
+{
+  "ticket": "PRD-INC-103",
+  "participant": "<<YOUR_NAME>>",
+  "sanitization": {
+    "inventory": [
+      "<<FILL: types of sensitive data you found, e.g. api-key, email>>"
+    ],
+    "placeholderStyle": "<<FILL: example of a placeholder you used>>"
+  },
+  "rewrittenPrompt": "<<FILL: the sanitized prompt P1 exactly as you sent it to Copilot (the instruction plus a few sanitized log lines)>>",
+  "logInterpretation": {
+    "firstErrorTime": "<<FILL: HH:MM:SS of the first ERROR line>>",
+    "errorCode": "<<FILL: the ERR_ code>>",
+    "failedPayments": "<<FILL: number of PAYMENT_FAILED lines (use grep -c or Select-String)>>",
+    "affectedComponent": "<<FILL: component name from the log>>"
+  },
+  "rca": {
+    "rootCause": "<<FILL: 1-2 sentences, mention the release and what was not released>>",
+    "knowledgeArticleId": "<<FILL: KB-2xx>>",
+    "fix": "<<FILL: how the incident was resolved>>"
+  },
+  "incidentSummary": {
+    "impact": "<<FILL>>",
+    "timeline": "<<FILL: include at least two times>>",
+    "rootCause": "<<FILL>>",
+    "resolution": "<<FILL>>",
+    "nextSteps": "<<FILL>>"
+  }
+}

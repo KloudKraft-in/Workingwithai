@@ -1,0 +1,3 @@
+KB-304  Database failover
+Symptom: connection errors to the database.
+Action: confirm failover and restart the app.

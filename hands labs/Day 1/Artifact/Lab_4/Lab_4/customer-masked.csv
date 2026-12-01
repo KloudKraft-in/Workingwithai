@@ -1,0 +1,6 @@
+customer_id,full_name,email,phone,card_number,account_note
+C1001,[MASKED],[MASKED],[MASKED],****-1111,Prefers email contact
+C1002,[MASKED],[MASKED],[MASKED],****-0004,Chargeback open
+C1003,[MASKED],[MASKED],[MASKED],****-0005,VIP customer
+C1004,[MASKED],[MASKED],[MASKED],****-0004,Password reset requested
+C1005,[MASKED],[MASKED],[MASKED],****-0002,Address change pending

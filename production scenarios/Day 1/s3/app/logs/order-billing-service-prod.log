@@ -1,0 +1,37 @@
+2026-11-28 13:55:02 INFO  [deploy] order-billing-service release 5.8.2 started on node app-prd-03
+2026-11-28 13:55:05 INFO  [config] gateway.apiKey=sk_live_9fA3kQ7LmN2xT8vB db.user=billing_app db.password=Pr0d#DbPass2026 pool.max=10
+2026-11-28 13:55:06 INFO  [config] cloud.accessKey=AKIAIOSFODNN7EXAMPLE region=ap-south-1
+2026-11-28 13:58:10 INFO  [orders] order 88121 accepted for Rahul Mehta <rahul.mehta@customer-acme.com> ip=203.0.113.45
+2026-11-28 13:58:11 INFO  [payments] charge ok order=88121 card=4111 1111 1111 1111 amount=1499.00
+2026-11-28 13:59:40 INFO  [orders] order 88122 accepted for Anita Rao <anita.rao@example.org> ip=203.0.113.77
+2026-11-28 13:59:41 INFO  [payments] charge ok order=88122 card=4111 1111 1111 1111 amount=320.50
+2026-11-28 14:01:02 INFO  [pool] active=4/10 idle=6 waiting=0
+2026-11-28 14:02:11 INFO  [auth] api call authorised header=Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1c2VyNDQ0In0.s3cr3tSigValue
+2026-11-28 14:03:20 INFO  [pool] active=6/10 idle=4 waiting=0
+2026-11-28 14:04:31 WARN  [payments] gateway response slow 3100 ms order=88140
+2026-11-28 14:04:32 WARN  [payments] retry 1 for order=88140 (connection not released after timeout)
+2026-11-28 14:05:11 WARN  [pool] active=8/10 idle=2 waiting=1
+2026-11-28 14:05:50 WARN  [payments] gateway response slow 4200 ms order=88143
+2026-11-28 14:05:51 WARN  [payments] retry 1 for order=88143 (connection not released after timeout)
+2026-11-28 14:06:30 WARN  [pool] active=10/10 idle=0 waiting=4
+2026-11-28 14:07:42 ERROR [pool] ERR_POOL_EXHAUSTED: no connections available (active=10/10 waiting=9) component=payment-service
+2026-11-28 14:07:43 ERROR [payments] PAYMENT_FAILED order=88150 reason=ERR_POOL_EXHAUSTED customer=Rahul Mehta phone=+91-98765-43210
+2026-11-28 14:07:58 ERROR [payments] PAYMENT_FAILED order=88151 reason=ERR_POOL_EXHAUSTED
+2026-11-28 14:08:12 ERROR [payments] PAYMENT_FAILED order=88152 reason=ERR_POOL_EXHAUSTED
+2026-11-28 14:08:40 ERROR [pool] ERR_POOL_EXHAUSTED: no connections available (active=10/10 waiting=14) component=payment-service
+2026-11-28 14:09:05 ERROR [payments] PAYMENT_FAILED order=88155 reason=ERR_POOL_EXHAUSTED
+2026-11-28 14:09:31 ERROR [payments] PAYMENT_FAILED order=88157 reason=ERR_POOL_EXHAUSTED customer=Anita Rao
+2026-11-28 14:10:02 INFO  [health] /health returned 503 for 61 seconds
+2026-11-28 14:10:44 ERROR [payments] PAYMENT_FAILED order=88160 reason=ERR_POOL_EXHAUSTED
+2026-11-28 14:11:15 ERROR [payments] PAYMENT_FAILED order=88162 reason=ERR_POOL_EXHAUSTED ip=203.0.113.90
+2026-11-28 14:12:03 INFO  [ops] on-call restarted order-billing-service on app-prd-03
+2026-11-28 14:12:40 INFO  [deploy] order-billing-service release 5.8.2 started on node app-prd-03
+2026-11-28 14:12:45 INFO  [pool] active=1/10 idle=9 waiting=0
+2026-11-28 14:13:20 INFO  [payments] charge ok order=88170 amount=75.00
+2026-11-28 14:14:02 WARN  [payments] gateway response slow 3900 ms order=88175
+2026-11-28 14:14:03 WARN  [payments] retry 1 for order=88175 (connection not released after timeout)
+2026-11-28 14:15:10 INFO  [pool] active=3/10 idle=7 waiting=0
+2026-11-28 14:20:00 INFO  [ops] rollback to release 5.8.1 approved CHG-5120
+2026-11-28 14:22:30 INFO  [deploy] order-billing-service release 5.8.1 started on node app-prd-03
+2026-11-28 14:23:10 INFO  [pool] active=2/10 idle=8 waiting=0
+2026-11-28 14:30:00 INFO  [payments] charge ok order=88190 amount=910.00

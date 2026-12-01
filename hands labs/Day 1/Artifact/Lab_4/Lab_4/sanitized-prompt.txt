@@ -1,0 +1,10 @@
+You are an operations analyst. Below is a sanitized application log (secrets removed). List the ERROR lines, explain the likely cause of each in one sentence, and say what extra information you would need. Do not ask me for credentials.
+
+2026-11-27 09:01:12 INFO  auth-svc     login ok user=[REDACTED-KEY] ip=10.20.4.17
+2026-11-27 09:01:15 DEBUG payment-api  request header Authorization: Bearer [REDACTED-KEY]
+2026-11-27 09:01:16 DEBUG payment-api  gateway api_key=[REDACTED-KEY]
+2026-11-27 09:02:01 ERROR db-conn      connection failed: Server=db01;User Id=svc_app;Password=[REDACTED-KEY];
+2026-11-27 09:02:44 INFO  order-svc    order 88123 placed card=[REDACTED-KEY] phone=[REDACTED-KEY]
+2026-11-27 09:03:10 WARN  storage-svc  upload retry using AWS key [REDACTED-KEY]
+2026-11-27 09:03:55 ERROR webhook-svc  signature check failed secret=[REDACTED-KEY]
+2026-11-27 09:04:20 INFO  order-svc    order 88124 placed

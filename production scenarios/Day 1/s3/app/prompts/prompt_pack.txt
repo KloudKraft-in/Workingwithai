@@ -1,0 +1,19 @@
+PROMPT PACK - PRD-INC-103  (use ONLY sanitized text. If the scanner is not CLEAN, do not paste.)
+
+P1 - LOG INTERPRETATION  (paste the content of work/sanitized.log)
+You are a production support engineer. Interpret this application log. Give: (1) the first error and its time, (2) the error code and affected component, (3) a timeline of the incident, (4) the most likely root cause with the log lines that support it. Say if you are unsure.
+
+P2 - INCIDENT SUMMARY
+From the log and your analysis above, write an incident summary with these headings: Impact, Timeline, Root cause, Resolution, Next steps. Keep each under 40 words. Do not invent facts that are not in the log.
+
+P3 - KNOWLEDGE SEARCH  (paste the four files in app/kb/)
+Using ONLY the knowledge articles below, which one matches the symptom 'no connections available (active=10/10)'? Give the article id and the recommended action. Say NOT FOUND if none match.
+
+P4 - BASIC RCA
+Write a five-line root cause analysis: what happened, why it happened, why it was not caught earlier, what fixed it, what prevents a repeat.
+
+
+CHAT LOG (required) - record every exchange in work/chat_log.md
+Exchanges: E1 Copilot - Interpret the sanitized log; E2 Copilot - Incident summary; E3 Copilot - Knowledge search; E4 Copilot - Challenge the root cause (follow-up)
+For each: PROMPT: (what you sent), RESPONSE: (the full reply), REVIEW: accept|edit|reject + reason.
+Follow-up exchanges need FOLLOW-UP-OF: E<number>.

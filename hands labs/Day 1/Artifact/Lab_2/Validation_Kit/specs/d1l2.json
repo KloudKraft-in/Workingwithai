@@ -1,0 +1,12 @@
+{
+  "lab_id": "d1l2",
+  "title": "Day 1 Lab 2 — AI Assistance Patterns for Operations",
+  "pass_mark": 80,
+  "required_files": [
+    "classification.csv",
+    "pattern-selection.csv",
+    "retrieval.csv",
+    "summaries.md",
+    "troubleshooting.md"
+  ]
+}

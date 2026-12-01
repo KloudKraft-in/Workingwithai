@@ -1,0 +1,7 @@
+FOUNDRY CHAT PLAYGROUND SETTINGS (use for every run)
+Model deployment : the one your instructor names (a small chat model)
+Temperature      : 0.2   (low = repeatable output)
+Max response     : 800 tokens or less
+Top P / others   : leave the defaults
+Add data / tools / agents : do NOT use. Only the System message box and the chat box.
+Lab data only. Never paste real company data.

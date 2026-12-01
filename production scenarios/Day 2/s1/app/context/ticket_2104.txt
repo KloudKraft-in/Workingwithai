@@ -1,0 +1,2 @@
+TICKET 2104 (for W4)
+Nightly backup on db-prd-01 failed with exit code 12. Backup window 01:00-03:00. Previous 14 runs succeeded.

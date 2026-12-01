@@ -1,0 +1,4 @@
+run,valid_json,same_keys_as_schema,note
+1,Y,Y,Parsed cleanly with parse_report.py; all 8 schema keys present and grounded in INC-3301 notes.
+2,Y,Y,Parsed cleanly with identical 8 schema keys and consistent values at temperature 0.2.
+3,Y,Y,Parsed cleanly with raw JSON output and exact schema conformance across all required fields.

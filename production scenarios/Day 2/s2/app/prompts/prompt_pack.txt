@@ -1,0 +1,17 @@
+PROMPT PACK - PRD-INC-202  (fictitious data only)
+
+PART 1 - FOUR ROLES  (New chat for each role)
+Paste: <persona line for the role> + the incident text from app/incident/orders_slowdown.md + 'What is happening and what should we do first?'
+Run it for SRE, Production Support, DBA and Cloud Engineer. Copy 2-3 lines of each answer, score each with the rubric, write the top finding.
+
+PART 2 - THREE REFINEMENT ROUNDS  (start from app/refine/baseline_prompt.txt)
+Round 1: improve the baseline once (add the most valuable missing part).  Run it, score it.
+Round 2: improve again using what the answer lacked (e.g. add a role, constraints or output format).  Run it, score it.
+Round 3: improve again (e.g. add a verification request).  Run it, score it.
+Record for each round: the prompt, 2-3 lines of the answer, the five scores, the total, and the ONE change you made.
+
+
+CHAT LOG (required) - record every exchange in work/chat_log.md
+Exchanges: E1 Copilot - Role 1 - SRE; E2 Copilot - Role 2 - DBA; E3 Copilot - Refined prompt (role + constraints + format); E4 Copilot - Verification follow-up
+For each: PROMPT: (what you sent), RESPONSE: (the full reply), REVIEW: accept|edit|reject + reason.
+Follow-up exchanges need FOLLOW-UP-OF: E<number>.

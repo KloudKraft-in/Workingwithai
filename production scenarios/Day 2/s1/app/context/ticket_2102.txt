@@ -1,0 +1,2 @@
+TICKET 2102 (for W2)
+User asra.k cannot open the payroll portal. Error 403 appeared after her group change on Monday. HR payroll closes Friday.

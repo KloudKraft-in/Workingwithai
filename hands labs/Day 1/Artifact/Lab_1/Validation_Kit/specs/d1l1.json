@@ -1,0 +1,11 @@
+{
+  "lab_id": "d1l1",
+  "title": "Day 1 Lab 1 — LLM Fundamentals & Confident-but-Wrong Answers",
+  "pass_mark": 80,
+  "required_files": [
+    "ai-log.csv",
+    "confident-errors.md",
+    "fact-sheet.txt",
+    "token-notes.md"
+  ]
+}

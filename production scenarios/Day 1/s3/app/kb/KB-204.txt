@@ -1,0 +1,3 @@
+KB-204  Disk full on application node
+Symptom: no space left on device.
+Action: rotate logs and extend the volume.

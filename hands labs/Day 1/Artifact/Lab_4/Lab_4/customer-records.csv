@@ -1,0 +1,6 @@
+customer_id,full_name,email,phone,card_number,account_note
+C1001,Anita Rao,anita.rao@acmecorp.example,+91-98765-43210,4111-1111-1111-1111,Prefers email contact
+C1002,Michael Chen,m.chen@globex.example,+1-415-555-0142,5500-0000-0000-0004,Chargeback open
+C1003,Sofia Marino,sofia.marino@initech.example,+44-20-7946-0958,3782-822463-10005,VIP customer
+C1004,Ravi Kumar,ravi.k@umbrella.example,+91-99887-77665,6011-0000-0000-0004,Password reset requested
+C1005,Lena Fischer,lena.fischer@hooli.example,+49-30-901820,4000-0000-0000-0002,Address change pending

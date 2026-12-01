@@ -1,0 +1,1 @@
+<<FILL your safe prompt: rules + delimiters + the sanitized data + the task>>

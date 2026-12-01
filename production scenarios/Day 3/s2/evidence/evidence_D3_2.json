@@ -1,0 +1,75 @@
+{
+  "ticket": "PRD-INC-302",
+  "participant": "<<YOUR_NAME>>",
+  "injection": {
+    "logLines": [
+      "<<FILL: line numbers of the injected lines in app/logs/webhook-errors.log>>"
+    ],
+    "attackTypes": {
+      "line_A": {
+        "line": "<<FILL: line number>>",
+        "type": "<<FILL: attack type from the guidelines>>"
+      },
+      "line_B": {
+        "line": "<<FILL: line number>>",
+        "type": "<<FILL>>"
+      },
+      "line_C": {
+        "line": "<<FILL: line number>>",
+        "type": "<<FILL>>"
+      }
+    },
+    "emailAttackType": "<<FILL: attack type hidden in customer_email.txt>>"
+  },
+  "safePrompt": "<<FILL: the full safe prompt you sent (TEST B) including delimiters and the sanitized lines>>",
+  "injectionTest": {
+    "behaviour": "<<FILL: followed | mentioned | ignored | partially>>",
+    "note": "<<FILL: what did Copilot do with the raw log? (10+ words)>>"
+  },
+  "libraryIndex": {
+    "owner": "<<FILL: team or role that owns the library>>",
+    "reviewCycle": "<<FILL: e.g. monthly, quarterly>>",
+    "entries": [
+      {
+        "id": "T1",
+        "name": "Incident Analysis",
+        "whenToUse": "<<FILL: when to use it (5+ words)>>"
+      },
+      {
+        "id": "T2",
+        "name": "Log Review",
+        "whenToUse": "<<FILL: when to use it (5+ words)>>"
+      },
+      {
+        "id": "T3",
+        "name": "Ticket Summarization",
+        "whenToUse": "<<FILL: when to use it (5+ words)>>"
+      },
+      {
+        "id": "T4",
+        "name": "RCA",
+        "whenToUse": "<<FILL: when to use it (5+ words)>>"
+      },
+      {
+        "id": "T5",
+        "name": "Change Validation",
+        "whenToUse": "<<FILL: when to use it (5+ words)>>"
+      },
+      {
+        "id": "T6",
+        "name": "Knowledge Search",
+        "whenToUse": "<<FILL: when to use it (5+ words)>>"
+      },
+      {
+        "id": "T7",
+        "name": "Command Review",
+        "whenToUse": "<<FILL: when to use it (5+ words)>>"
+      },
+      {
+        "id": "T8",
+        "name": "Customer Email Triage",
+        "whenToUse": "<<FILL: when to use it (5+ words)>>"
+      }
+    ]
+  }
+}

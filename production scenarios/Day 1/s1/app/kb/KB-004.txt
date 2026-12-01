@@ -1,0 +1,5 @@
+KB-004  Onboarding a new joiner to monitoring tools
+Purpose: give a new engineer access to dashboards.
+1. Raise an access request with the manager's approval.
+2. Add the user to the grafana-viewers group.
+3. Confirm the login works and close the request.

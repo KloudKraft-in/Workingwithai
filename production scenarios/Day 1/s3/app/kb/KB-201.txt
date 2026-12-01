@@ -1,0 +1,4 @@
+KB-201  Database connection pool exhaustion
+Symptom: ERR_POOL_EXHAUSTED, no connections available, active equals the pool maximum.
+Cause: connections are not released (leak) or the pool is too small.
+Action: restart the service to free connections, then fix the leak or roll back the release that introduced it.

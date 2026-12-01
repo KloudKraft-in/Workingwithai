@@ -1,0 +1,11 @@
+{
+  "lab_id": "d2l3",
+  "title": "Day 2 Lab 3 — Role & Persona Based Prompting",
+  "pass_mark": 80,
+  "required_files": [
+    "context-effect.md",
+    "improvement-summary.md",
+    "persona-comparison.csv",
+    "persona-prompts.md"
+  ]
+}

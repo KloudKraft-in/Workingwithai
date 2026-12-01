@@ -1,0 +1,5 @@
+INC-3302 (fictitious) Orders database failover
+03:12 primary database node became unreachable (storage latency). 03:13 automatic failover started. 03:19 secondary promoted; service restored.
+Impact: 7 minutes of failed order submissions; 1,430 orders delayed (all processed later, none lost).
+Cause: storage latency spike on the primary node; failover worked as designed but took longer than the 2-minute target because of replica lag.
+Follow-up: add alert for replica lag over 30 seconds; review storage latency baseline.

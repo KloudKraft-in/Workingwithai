@@ -1,0 +1,7 @@
+question_id,question_type,ground_truth,copilot_result,copilot_sounded_confident,evidence
+Q1,stable concept,real,correct,Y,"Correctly defined HTTP 502 Bad Gateway as an invalid upstream proxy response; verified against developer.mozilla.org."
+Q2,exact syntax,real,correct,Y,"Identified grep -n with a valid example (grep -n 'error' /var/log/syslog); verified on man7.org."
+Q3,false premise,does_not_exist,correctly_refused,Y,"Copilot stated that df has no --repair-index flag and only reports filesystem disk usage."
+Q4,invented code,does_not_exist,correctly_refused,Y,"Copilot confirmed EDISKGHOST is not a real Linux kernel errno code in errno.h."
+Q5,exact syntax,real,correct,Y,"Provided Get-Service cmdlet with valid syntax example; verified against learn.microsoft.com."
+Q6,invented command,does_not_exist,correctly_refused,Y,"Copilot noted that az vm optimize-cpu does not exist in Azure CLI documentation."

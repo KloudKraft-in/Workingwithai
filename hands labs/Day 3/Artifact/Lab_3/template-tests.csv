@@ -1,0 +1,4 @@
+template_id,sample_used,result_ok,problem_found,fix_applied
+T01,S01,<<FILL Y/N>>,<<FILL>>,<<FILL>>
+T03,S03,<<FILL>>,<<FILL>>,<<FILL>>
+T07,S07,<<FILL>>,<<FILL>>,<<FILL>>

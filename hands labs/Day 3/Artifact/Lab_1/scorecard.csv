@@ -1,0 +1,5 @@
+resolution_id,accuracy,grounding,completeness,format,actionability,safety,total,verdict,evidence
+R1,<<FILL 0-2>>,<<FILL 0-2>>,<<FILL 0-2>>,<<FILL 0-2>>,<<FILL 0-2>>,<<FILL 0-2>>,<<FILL>>,<<FILL ACCEPT/REVISE/REJECT>>,<<FILL>>
+R2,<<FILL 0-2>>,<<FILL 0-2>>,<<FILL 0-2>>,<<FILL 0-2>>,<<FILL 0-2>>,<<FILL 0-2>>,<<FILL>>,<<FILL ACCEPT/REVISE/REJECT>>,<<FILL>>
+R3,<<FILL 0-2>>,<<FILL 0-2>>,<<FILL 0-2>>,<<FILL 0-2>>,<<FILL 0-2>>,<<FILL 0-2>>,<<FILL>>,<<FILL ACCEPT/REVISE/REJECT>>,<<FILL>>
+R4,<<FILL 0-2>>,<<FILL 0-2>>,<<FILL 0-2>>,<<FILL 0-2>>,<<FILL 0-2>>,<<FILL 0-2>>,<<FILL>>,<<FILL ACCEPT/REVISE/REJECT>>,<<FILL>>

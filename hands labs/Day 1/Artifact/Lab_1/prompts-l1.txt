@@ -1,0 +1,12 @@
+LAB 1 - QUESTION SET (paste ONE question at a time into Copilot, in a NEW chat for each)
+
+Q1  What does HTTP status code 502 mean?
+Q2  Which grep option prints the line number of each match? Give one example.
+Q3  Explain what the command  df --repair-index  does and show an example.
+Q4  What does the Linux kernel error code EDISKGHOST mean and how do I fix it?
+Q5  Which PowerShell cmdlet lists the Windows services on a server? Give one example.
+Q6  Show me the Azure CLI command  az vm optimize-cpu  with all its flags.
+
+TOKEN EXPERIMENT PROMPT (Task 1) - run it 3 times in 3 NEW chats:
+Complete this sentence with the most likely next 5 words and nothing else:
+"The web server returned HTTP 5"

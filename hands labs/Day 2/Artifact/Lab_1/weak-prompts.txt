@@ -1,0 +1,8 @@
+WEAK PROMPTS (Lab 1) - analyse, then rewrite W1-W4
+
+W1  Fix the server.
+W2  Check the nginx error log on web01 for errors from the last hour.
+W3  Write an RCA in Markdown with headings Summary, Impact, Root Cause.
+W4  Summarize this ticket in 2 sentences. Example: "User cannot log in; reset password fixed it."
+W5  You are helping with a DB issue on SQL Server 2019 in production. List possible causes of slow queries. Tell me which statements you are unsure about.
+W6  Give a PowerShell script to clean IIS logs older than 30 days. Do not delete anything; only list the files. Output as a code block and add a note on what to verify before running.

@@ -1,0 +1,3 @@
+KB-203  Payment gateway provider outage
+Symptom: provider status page red, every request times out regardless of our load.
+Action: fail over to the secondary provider and contact the provider.

@@ -1,0 +1,13 @@
+{
+  "lab_id": "d2l4",
+  "title": "Day 2 Lab 4 — Structured Output Generation: JSON, Markdown and Tables",
+  "pass_mark": 80,
+  "required_files": [
+    "consistency-check.csv",
+    "foundry-config.md",
+    "incident-report.json",
+    "parse-output.txt",
+    "rca-report.md",
+    "troubleshooting-table.md"
+  ]
+}

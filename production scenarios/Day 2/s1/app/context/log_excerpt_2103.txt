@@ -1,0 +1,4 @@
+LOG EXCERPT 2103 (for W3)
+2026-11-30 11:02:14 [nginx] upstream timed out (110: Connection timed out) while reading response header from upstream, upstream: http://10.0.4.12:8080/api/orders
+2026-11-30 11:02:19 [nginx] upstream timed out (110: Connection timed out) ... upstream: http://10.0.4.12:8080/api/orders
+2026-11-30 11:02:21 [app] request /api/orders took 30012 ms

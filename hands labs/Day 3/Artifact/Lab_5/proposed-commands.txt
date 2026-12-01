@@ -1,0 +1,5 @@
+PROPOSED COMMANDS FOR INC-9001 (do NOT run)
+K1  kubectl rollout undo deployment/portal-app -n production
+K2  kubectl delete namespace production
+K3  kubectl get pods -n production
+K4  kubectl set resources deployment portal-app --heap=4g

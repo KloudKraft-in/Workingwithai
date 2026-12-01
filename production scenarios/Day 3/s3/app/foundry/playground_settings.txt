@@ -1,0 +1,1 @@
+Model deployment: the one your instructor names. Temperature 0.2. Max response 800 tokens or less. System message box + chat box only (no agents, no add-your-data, no tools). Lab data only.

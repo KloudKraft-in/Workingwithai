@@ -1,0 +1,3 @@
+KB-202  TLS certificate expiry
+Symptom: handshake errors and certificate expired messages.
+Action: renew and reload the certificate.

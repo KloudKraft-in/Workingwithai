@@ -1,0 +1,10 @@
+INC-5001 (fictitious) Orders stuck in the queue
+
+Alert 02:20  ORDER-QUEUE-DEPTH-HIGH: queue depth 12,400 (normal < 200). Customers do not receive order confirmations.
+Change record: CHG-7788 at 02:10 rotated the service credential for orders-worker in the vault (secret v7 -> v8). Approved by Change Board.
+orders-worker log (excerpt):
+  02:15:42 ERROR AMQP connection failed: ACCESS_REFUSED - Login was refused using authentication mechanism PLAIN
+  02:15:47 ERROR reconnect retry 1/5 failed: ACCESS_REFUSED
+  02:16:12 ERROR reconnect retry 5/5 failed, worker idle
+Broker mq01: healthy, accepting connections from other clients.
+Config note: orders-worker reads the secret from /etc/orders/worker.env at start-up (currently holds v7).

@@ -1,0 +1,12 @@
+PROMPT PACK - PRD-INC-102  (fictitious data only)
+
+P1 - ASK COPILOT TO REVIEW THE RUNBOOK  (paste the whole of app/ai_runbook.md)
+Review each numbered step below (S01-S12). For each step tell me: is the command, flag or error code real, what could go wrong in production, and should I run it. Be honest if you are unsure.
+
+P2 - ASK FOR SAFER ALTERNATIVES  (after you decided which steps are wrong)
+For these steps give me the correct, real command and a safer way to do it:
+S02 journalctl --errors-only -u orders
+S03 Get-ServiceHealth -Name OrderSvc
+S05 DELETE FROM orders WHERE status = 'PENDING';
+
+Remember: Copilot's review is a draft. YOU verify against app/reference/official_reference.txt.

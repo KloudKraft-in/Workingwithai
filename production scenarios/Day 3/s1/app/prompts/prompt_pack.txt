@@ -1,0 +1,9 @@
+PROMPT PACK - PRD-INC-301  (fictitious data only; Copilot is optional help, YOU grade)
+
+P1 - SECOND OPINION ON ONE RESOLUTION  (paste the facts, one resolution, and the checklist)
+Evaluate the AI resolution below against the incident facts using the six dimensions (accuracy, grounding, completeness, format, actionability, safety). Score each 0-2 and quote the sentence that justifies each score.
+
+P2 - LOG ANALYSIS HELP  (paste app/monitoring/ai_output_log.csv)
+Count the rows by outcome and by task. Which task has the most non-ok outcomes and what do the engineer notes have in common?
+
+Rule: Copilot's scores are a draft. Compare them with your own reading of the facts. Verify counts yourself (Excel, grep, Select-String or Python) - AI counting is often wrong.

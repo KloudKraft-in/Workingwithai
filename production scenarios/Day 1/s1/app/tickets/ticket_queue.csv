@@ -1,0 +1,11 @@
+ticket_id,subject
+TKT-1001,"Checkout page returns HTTP 500 for every customer since 09:05"
+TKT-1002,"Cannot connect to VPN - my password expired this morning"
+TKT-1003,"Reporting database replica is 40 minutes behind the primary"
+TKT-1004,"Please give the new joiner Priya read access to the Grafana dashboards"
+TKT-1005,"Packet loss between the Pune office and the data centre, VoIP calls are choppy"
+TKT-1006,"Order API latency is 8 seconds for enterprise customers, SLA breach in 2 hours"
+TKT-1007,"Laptop battery is swelling and the case has lifted - safety concern"
+TKT-1008,"Monthly finance report email was not delivered, we can re-run it manually"
+TKT-1009,"Payment service is completely down, no payments are being processed"
+TKT-1010,"Request to install VS Code on my workstation"

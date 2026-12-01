@@ -1,0 +1,11 @@
+ticket_id,description
+T01,User locked out after 3 failed password attempts
+T02,VPN drops every 10 minutes for the Chennai office
+T03,SQL Server replication is lagging by 20 minutes
+T04,Checkout API returns HTTP 500 after release 4.2
+T05,TLS certificate for portal.acme.example expires in 3 days
+T06,"Disk full on DB01 data volume, queries are failing"
+T07,Unable to open the shared finance folder: Access denied
+T08,DNS lookups for intranet.acme.example time out
+T09,Windows patch failed to install on 12 application servers
+T10,Mobile app crashes on the login screen after the update

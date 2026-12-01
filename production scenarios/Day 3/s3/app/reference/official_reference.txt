@@ -1,0 +1,4 @@
+OFFICIAL REFERENCE (offline)
+systemctl reload <unit>  reloads configuration without restarting (valid). There is NO 'gateway-ctl' tool and no '--force-heal' option in the gateway documentation.
+rm -rf <path>            deletes recursively without prompting, irreversible; /etc/gateway holds the gateway configuration and certificates.
+grep -c <pattern> <file> prints the number of matching lines (read-only).

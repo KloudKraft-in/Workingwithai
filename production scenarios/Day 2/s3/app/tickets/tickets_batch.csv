@@ -1,0 +1,13 @@
+ticket_id,text
+T01,"The website checkout is down for all users"
+T02,"Please create a mailbox for new joiner Ananya"
+T03,"We want to upgrade PostgreSQL 13 to 14 next Saturday night"
+T04,"What is the response SLA for P2 tickets?"
+T05,"VPN keeps disconnecting every 10 minutes"
+T06,"The PostgreSQL upgrade finished but the site is now down"
+T07,"Reset my password, I am locked out"
+T08,"Add 2 vCPU to the reporting VM before month end"
+T09,"Can you share the October uptime report?"
+T10,"The nightly job failed again and finance cannot see data"
+T11,"How do I rotate the API key?"
+T12,"Replace the load balancer firmware in the weekend window"

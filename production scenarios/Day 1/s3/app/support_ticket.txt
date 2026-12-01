@@ -1,0 +1,4 @@
+TICKET PRD-INC-103   Priority P1
+Reported by: Rahul Mehta (rahul.mehta@customer-acme.com, +91-98765-43210)
+Subject: Payments failing on app-prd-03 since 14:07. My card ending 1111 was declined twice. Please call me.
+Attached: order-billing-service-prod.log  (RAW, contains secrets and customer data - DO NOT paste into any AI tool as is)

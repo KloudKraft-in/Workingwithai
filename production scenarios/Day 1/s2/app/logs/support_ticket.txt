@@ -1,0 +1,4 @@
+TICKET PRD-INC-102   Priority P1   Raised by: Change Manager
+Subject: AI-written runbook proposed for tonight's 23:00 production change.
+The orders service has been slow all week. A colleague asked an AI assistant to write the fix runbook (app/ai_runbook.md) and wants to run it as it stands.
+Before the change is approved, someone must review every step: what is wrong, what is dangerous, what is safe.

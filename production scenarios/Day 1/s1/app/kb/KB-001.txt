@@ -1,0 +1,5 @@
+KB-001  Restarting the orders service safely
+Purpose: restart orders-api without dropping in-flight orders.
+1. Drain the node from the load balancer.
+2. Run: systemctl restart orders
+3. Wait for the /health endpoint to return 200 before re-adding the node.

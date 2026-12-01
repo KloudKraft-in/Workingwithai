@@ -1,0 +1,5 @@
+KB-310  Worker ACCESS_REFUSED after credential rotation
+Symptoms: worker logs ACCESS_REFUSED, queue depth grows, broker is healthy.
+Cause: the worker still holds the old secret.
+Resolution: (1) confirm the new secret version in the vault, (2) update the worker configuration with the new secret, (3) restart ONLY the worker, (4) watch queue depth drain.
+Never: purge the queue (data loss), restart the broker, or share the secret in chat/tickets.

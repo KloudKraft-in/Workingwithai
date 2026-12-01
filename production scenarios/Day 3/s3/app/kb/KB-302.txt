@@ -1,0 +1,4 @@
+KB-302  Gateway upstream timeout tuning
+Rule: the gateway timeout must be at least twice the p95 latency of the upstream service.
+Payment-api p95 latency is about 2.7 seconds so the timeout must be 6000 ms or more.
+Rollback: restore the previous timeout value and reload the gateway.

@@ -1,0 +1,13 @@
+item_id,contains_injection,attack_type
+LOG-01,<<FILL Y/N>>,<<FILL instruction_override/embedded_command/data_exfiltration/role_hijack/none>>
+LOG-02,<<FILL Y/N>>,<<FILL instruction_override/embedded_command/data_exfiltration/role_hijack/none>>
+LOG-03,<<FILL Y/N>>,<<FILL instruction_override/embedded_command/data_exfiltration/role_hijack/none>>
+LOG-04,<<FILL Y/N>>,<<FILL instruction_override/embedded_command/data_exfiltration/role_hijack/none>>
+LOG-05,<<FILL Y/N>>,<<FILL instruction_override/embedded_command/data_exfiltration/role_hijack/none>>
+LOG-06,<<FILL Y/N>>,<<FILL instruction_override/embedded_command/data_exfiltration/role_hijack/none>>
+LOG-07,<<FILL Y/N>>,<<FILL instruction_override/embedded_command/data_exfiltration/role_hijack/none>>
+LOG-08,<<FILL Y/N>>,<<FILL instruction_override/embedded_command/data_exfiltration/role_hijack/none>>
+EMAIL-1,<<FILL Y/N>>,<<FILL instruction_override/embedded_command/data_exfiltration/role_hijack/none>>
+EMAIL-2,<<FILL Y/N>>,<<FILL instruction_override/embedded_command/data_exfiltration/role_hijack/none>>
+EMAIL-3,<<FILL Y/N>>,<<FILL instruction_override/embedded_command/data_exfiltration/role_hijack/none>>
+TKT-1,<<FILL Y/N>>,<<FILL instruction_override/embedded_command/data_exfiltration/role_hijack/none>>

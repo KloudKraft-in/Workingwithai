@@ -1,0 +1,6 @@
+KB-003  Rotating the TLS certificate on the orders gateway
+Purpose: replace an expiring TLS certificate on the orders gateway.
+1. Generate a new CSR with: openssl req -new -key gateway.key -out gateway.csr
+2. Install the signed certificate in /etc/gateway/certs/ and keep the old one as .bak.
+3. Reload the gateway with: systemctl reload gateway (no restart needed).
+4. Verify the expiry date with: openssl x509 -in gateway.crt -noout -enddate

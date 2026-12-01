@@ -1,0 +1,3 @@
+INC-2210 (fictitious)  invoice-portal is DOWN for all users since 10:02. Load balancer returns HTTP 503.
+Last deployment: CHG-7002 at 09:55 (new portal build 5.1). Database and network dashboards look normal.
+You are the first responder. Need a plan for the first 15 minutes.

@@ -1,0 +1,4 @@
+KB-301  Gateway 502 errors
+Symptom: 502 returned by the gateway.
+Check: is the upstream timeout shorter than the upstream's normal response time?
+Action: compare the timeout setting with p95 latency of the upstream.

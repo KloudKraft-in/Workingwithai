@@ -1,0 +1,18 @@
+{
+  "ticket": "PRD-INC-203",
+  "participant": "<<YOUR_NAME>>",
+  "foundrySettings": {
+    "deploymentName": "<<FILL: model deployment you used>>",
+    "temperature": "<<FILL: number, 0.3 or lower>>",
+    "maxTokens": "<<FILL: number, 800 or lower>>"
+  },
+  "fewShot": {
+    "systemMessage": "<<FILL: paste your complete few-shot system message>>",
+    "zeroShotCorrect": "<<FILL: how many of 12 were correct? (compare with the rules)>>",
+    "fewShotCorrect": "<<FILL: how many of 12 were correct after few-shot?>>"
+  },
+  "reflection": {
+    "whatFewShotFixed": "<<FILL: which tickets changed and why? (15+ words)>>",
+    "remainingErrors": "<<FILL: what still goes wrong, or why nothing does (5+ words)>>"
+  }
+}

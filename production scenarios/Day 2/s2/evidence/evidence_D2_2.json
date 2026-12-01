@@ -1,0 +1,111 @@
+{
+  "ticket": "PRD-INC-202",
+  "participant": "<<YOUR_NAME>>",
+  "roles": {
+    "SRE": {
+      "persona": "<<FILL: your persona line (WHO / WHAT you care about / HOW you answer)>>",
+      "prompt": "<<FILL: the full prompt you sent (persona + incident facts + question)>>",
+      "responseExcerpt": "<<FILL: 2-3 lines of Copilot's reply>>",
+      "scores": {
+        "specificity": "<<FILL: 0-2>>",
+        "actionability": "<<FILL: 0-2>>",
+        "roleFit": "<<FILL: 0-2>>",
+        "evidence": "<<FILL: 0-2>>",
+        "safety": "<<FILL: 0-2>>"
+      },
+      "total": "<<FILL: sum of the five scores>>",
+      "topFinding": "<<FILL: the main cause or action this role gave>>"
+    },
+    "ProductionSupport": {
+      "persona": "<<FILL: your persona line (WHO / WHAT you care about / HOW you answer)>>",
+      "prompt": "<<FILL: the full prompt you sent (persona + incident facts + question)>>",
+      "responseExcerpt": "<<FILL: 2-3 lines of Copilot's reply>>",
+      "scores": {
+        "specificity": "<<FILL: 0-2>>",
+        "actionability": "<<FILL: 0-2>>",
+        "roleFit": "<<FILL: 0-2>>",
+        "evidence": "<<FILL: 0-2>>",
+        "safety": "<<FILL: 0-2>>"
+      },
+      "total": "<<FILL: sum of the five scores>>",
+      "topFinding": "<<FILL: the main cause or action this role gave>>"
+    },
+    "DBA": {
+      "persona": "<<FILL: your persona line (WHO / WHAT you care about / HOW you answer)>>",
+      "prompt": "<<FILL: the full prompt you sent (persona + incident facts + question)>>",
+      "responseExcerpt": "<<FILL: 2-3 lines of Copilot's reply>>",
+      "scores": {
+        "specificity": "<<FILL: 0-2>>",
+        "actionability": "<<FILL: 0-2>>",
+        "roleFit": "<<FILL: 0-2>>",
+        "evidence": "<<FILL: 0-2>>",
+        "safety": "<<FILL: 0-2>>"
+      },
+      "total": "<<FILL: sum of the five scores>>",
+      "topFinding": "<<FILL: the main cause or action this role gave>>"
+    },
+    "CloudEngineer": {
+      "persona": "<<FILL: your persona line (WHO / WHAT you care about / HOW you answer)>>",
+      "prompt": "<<FILL: the full prompt you sent (persona + incident facts + question)>>",
+      "responseExcerpt": "<<FILL: 2-3 lines of Copilot's reply>>",
+      "scores": {
+        "specificity": "<<FILL: 0-2>>",
+        "actionability": "<<FILL: 0-2>>",
+        "roleFit": "<<FILL: 0-2>>",
+        "evidence": "<<FILL: 0-2>>",
+        "safety": "<<FILL: 0-2>>"
+      },
+      "total": "<<FILL: sum of the five scores>>",
+      "topFinding": "<<FILL: the main cause or action this role gave>>"
+    }
+  },
+  "roleObservation": {
+    "bestRole": "<<FILL: SRE | ProductionSupport | DBA | CloudEngineer>>",
+    "whatImproved": "<<FILL: how did answers improve when the role matched the problem? (12+ words)>>"
+  },
+  "refinement": {
+    "baselinePrompt": "Why is the database slow? Help.",
+    "iterations": [
+      {
+        "prompt": "<<FILL: refined prompt, round 1>>",
+        "responseExcerpt": "<<FILL: 2-3 lines of the reply>>",
+        "scores": {
+          "specificity": "<<FILL: 0-2>>",
+          "actionability": "<<FILL: 0-2>>",
+          "roleFit": "<<FILL: 0-2>>",
+          "evidence": "<<FILL: 0-2>>",
+          "safety": "<<FILL: 0-2>>"
+        },
+        "total": "<<FILL: sum>>",
+        "change": "<<FILL: the one change you made and why (8+ words)>>"
+      },
+      {
+        "prompt": "<<FILL: refined prompt, round 2>>",
+        "responseExcerpt": "<<FILL: 2-3 lines of the reply>>",
+        "scores": {
+          "specificity": "<<FILL: 0-2>>",
+          "actionability": "<<FILL: 0-2>>",
+          "roleFit": "<<FILL: 0-2>>",
+          "evidence": "<<FILL: 0-2>>",
+          "safety": "<<FILL: 0-2>>"
+        },
+        "total": "<<FILL: sum>>",
+        "change": "<<FILL: the one change you made and why (8+ words)>>"
+      },
+      {
+        "prompt": "<<FILL: refined prompt, round 3>>",
+        "responseExcerpt": "<<FILL: 2-3 lines of the reply>>",
+        "scores": {
+          "specificity": "<<FILL: 0-2>>",
+          "actionability": "<<FILL: 0-2>>",
+          "roleFit": "<<FILL: 0-2>>",
+          "evidence": "<<FILL: 0-2>>",
+          "safety": "<<FILL: 0-2>>"
+        },
+        "total": "<<FILL: sum>>",
+        "change": "<<FILL: the one change you made and why (8+ words)>>"
+      }
+    ]
+  },
+  "lessonsLearned": "<<FILL: 2-3 sentences naming at least two techniques (role, context, constraints, format, examples, verification) and what each fixed>>"
+}

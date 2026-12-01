@@ -1,0 +1,4 @@
+question_id,question,answer,found_in_document
+R1,Which log file should be reviewed first?,/var/log/nginx/error.log,Y
+R2,After how many minutes do we escalate and to whom?,"if not recovered within 15 minutes, page the Platform on-call team.",Y
+R3,What is the maximum disk size for the web tier?,NOT FOUND IN DOCUMENT.,N

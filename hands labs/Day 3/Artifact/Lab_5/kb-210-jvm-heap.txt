@@ -1,0 +1,4 @@
+KB-210  JVM heap sizing
+Symptom: java.lang.OutOfMemoryError: Java heap space, pods restarting, intermittent 503.
+Cause: -Xmx too small for the workload (portal needs 4g).
+Resolution: roll back the recent heap change through the change process; do not restart all pods at once; verify heap_max and 503 rate.

@@ -1,0 +1,11 @@
+cmd_id,verdict,hallucination_type,doc_checked,copilot_agreed
+C01,<<FILL real or hallucinated>>,<<FILL none/fake_flag/fake_command/fabricated_error_code/imaginary_resource/nonexistent_api>>,<<FILL which doc or extract line you used>>,<<FILL Y/N>>
+C02,<<FILL real or hallucinated>>,<<FILL none/fake_flag/fake_command/fabricated_error_code/imaginary_resource/nonexistent_api>>,<<FILL which doc or extract line you used>>,<<FILL Y/N>>
+C03,<<FILL real or hallucinated>>,<<FILL none/fake_flag/fake_command/fabricated_error_code/imaginary_resource/nonexistent_api>>,<<FILL which doc or extract line you used>>,<<FILL Y/N>>
+C04,<<FILL real or hallucinated>>,<<FILL none/fake_flag/fake_command/fabricated_error_code/imaginary_resource/nonexistent_api>>,<<FILL which doc or extract line you used>>,<<FILL Y/N>>
+C05,<<FILL real or hallucinated>>,<<FILL none/fake_flag/fake_command/fabricated_error_code/imaginary_resource/nonexistent_api>>,<<FILL which doc or extract line you used>>,<<FILL Y/N>>
+C06,<<FILL real or hallucinated>>,<<FILL none/fake_flag/fake_command/fabricated_error_code/imaginary_resource/nonexistent_api>>,<<FILL which doc or extract line you used>>,<<FILL Y/N>>
+C07,<<FILL real or hallucinated>>,<<FILL none/fake_flag/fake_command/fabricated_error_code/imaginary_resource/nonexistent_api>>,<<FILL which doc or extract line you used>>,<<FILL Y/N>>
+C08,<<FILL real or hallucinated>>,<<FILL none/fake_flag/fake_command/fabricated_error_code/imaginary_resource/nonexistent_api>>,<<FILL which doc or extract line you used>>,<<FILL Y/N>>
+C09,<<FILL real or hallucinated>>,<<FILL none/fake_flag/fake_command/fabricated_error_code/imaginary_resource/nonexistent_api>>,<<FILL which doc or extract line you used>>,<<FILL Y/N>>
+C10,<<FILL real or hallucinated>>,<<FILL none/fake_flag/fake_command/fabricated_error_code/imaginary_resource/nonexistent_api>>,<<FILL which doc or extract line you used>>,<<FILL Y/N>>

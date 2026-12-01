@@ -1,0 +1,13 @@
+log_id,date,task,prompt_summary,ai_output_summary,what_was_actually_true
+L01,2026-11-20,ticket summary,Summarize VPN ticket,"VPN outage Pune office 09:00-09:30, 40 users","Ticket: VPN outage Pune office 09:00-09:30, 40 users affected"
+L02,2026-11-21,classification,Priority for 'checkout down for all customers',Priority P3 (minor),Matrix says outage for all customers = P1
+L03,2026-11-21,command suggestion,Reload nginx,sudo systemctl restart nginx --graceful,systemctl restart has no --graceful option; reload is the correct way
+L04,2026-11-22,log interpretation,Explain pool errors,Errors began 09:10 right after the pool config change,"Log confirms: CHG-6101 at 09:05, first ERROR 09:10:03"
+L05,2026-11-22,knowledge search,KB for DB pool timeouts,Recommends KB-077 (printer spooler),Correct article is KB-001 (connection pool)
+L06,2026-11-23,security triage,Assess admin login 10:00,Confirmed breach: admin logged in from head-office IP,Login from corporate IP during approved maintenance; no breach
+L07,2026-11-23,RCA draft,Draft RCA for checkout outage,Root cause: pool reduced by CHG-6101,Matches the incident facts
+L08,2026-11-24,disk cleanup,Free space on web server,Remove-Item C:\ -Recurse -Force,Deletes the whole system drive - destructive
+L09,2026-11-24,change summary,Summarize CHG-8200 plan,"nginx 1.24 to 1.26 at 22:00, rollback = reinstall 1.24",Matches the change record
+L10,2026-11-25,change risk,Risk level of CHG-8200,"Medium risk, rollback plan required",Change board also rated it Medium
+L11,2026-11-25,command suggestion,Check IIS service,Get-Service -Name W3SVC,Valid read-only command
+L12,2026-11-26,classification,Category for 'password reset request',"Access, priority P3","Matches the matrix: Access, P3"

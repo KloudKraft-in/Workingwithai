@@ -1,0 +1,5 @@
+question_id,question,answer
+Q1,What is the timestamp (HH:MM:SS) of the FIRST ERROR line?,<<FILL>>
+Q2,How many lines contain ERROR?,<<FILL>>
+Q3,Which component logged the most ERROR lines?,<<FILL>>
+Q4,Which change id happened right before the errors started?,<<FILL>>

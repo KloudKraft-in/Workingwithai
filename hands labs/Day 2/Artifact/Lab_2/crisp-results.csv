@@ -1,0 +1,4 @@
+scenario,used_all_5_elements,evidence_cited_by_copilot,quality_1to5,one_improvement
+Ticket analysis,<<FILL Y/N>>,<<FILL Y/N>>,<<FILL 1-5>>,<<FILL>>
+Log investigation,<<FILL Y/N>>,<<FILL Y/N>>,<<FILL 1-5>>,<<FILL>>
+Incident response,<<FILL Y/N>>,<<FILL Y/N>>,<<FILL 1-5>>,<<FILL>>

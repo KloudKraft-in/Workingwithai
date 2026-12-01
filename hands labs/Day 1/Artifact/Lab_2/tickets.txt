@@ -1,0 +1,22 @@
+TICKETS - Lab 2 (fictitious)
+
+TKT-101  Opened 09:12  Reporter: Service Desk
+  Payment API returns HTTP 500 for ALL customers since 09:10. Checkout page is down.
+  Monitoring alert PAY-5XX-HIGH is firing. No workaround known.
+
+TKT-102  Opened 09:40  Reporter: Anita (Finance)
+  I cannot print to the floor-3 printer. The floor-2 printer works fine, I am using that for now.
+
+TKT-103  Opened 10:05  Reporter: Finance Manager
+  Reporting dashboard is very slow for the finance team (about 20 users). Month-end close is today.
+  There is no workaround and reports time out after 60 seconds.
+
+TKT-104  Opened 10:30  Reporter: HR
+  Request: please add new joiner Ravi Kumar to the Ops-DL mailing list.
+
+TKT-105  Opened 11:02  Reporter: SOC Analyst
+  Multiple successful logins on the domain admin account from an unknown country within 5 minutes.
+  Possible account compromise / security breach.
+
+TKT-106  Opened 11:20  Reporter: Marketing
+  The logo in the intranet footer looks blurry on high-resolution screens. Cosmetic only.

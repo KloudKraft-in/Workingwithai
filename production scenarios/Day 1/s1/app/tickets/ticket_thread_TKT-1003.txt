@@ -1,0 +1,17 @@
+TICKET THREAD  TKT-1003  (Reporting database replica lag)
+[09:12] Ravi (Service Desk): Finance says the month-end dashboards show yesterday's numbers.
+[09:14] Ravi: Opened TKT-1003, priority set to P2.
+[09:20] Meera (DBA): Checked rpt-replica-02. Replication lag is 40 minutes and growing.
+[09:22] Meera: The primary is healthy. CPU 35 percent, no errors in the primary log.
+[09:25] Meera: A long-running ETL query started at 08:30 on rpt-replica-02 and holds a snapshot.
+[09:27] Meera: The replica cannot apply WAL while the snapshot is held.
+[09:31] Ravi: Finance asks if they should re-run their reports.
+[09:33] Meera: No. Re-running will make it worse. Wait for my update.
+[09:40] Meera: ETL owner contacted. They will cancel the query at 09:50.
+[09:42] Ravi: Informed finance, next update at 10:00.
+[09:50] Meera: Query cancelled. Lag is now dropping, about 5 minutes per 10 minutes.
+[10:00] Meera: Lag is 28 minutes. Expect full catch-up by about 10:45.
+[10:02] Ravi: Updated finance. Ticket stays open until lag is under 1 minute.
+[10:30] Meera: Lag is 9 minutes.
+[10:46] Meera: Lag is 0. ETL job moved to the nightly window so it will not run during business hours.
+[10:50] Ravi: Confirmed with finance. Closing ticket.

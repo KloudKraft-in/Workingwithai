@@ -1,0 +1,60 @@
+{
+  "type": "object",
+  "required": [
+    "incidentId",
+    "severity",
+    "service",
+    "startTime",
+    "endTime",
+    "customersAffected",
+    "rootCause",
+    "resolution",
+    "status",
+    "actions"
+  ],
+  "properties": {
+    "incidentId": {
+      "type": "string"
+    },
+    "severity": {
+      "enum": [
+        "SEV-1",
+        "SEV-2",
+        "SEV-3",
+        "SEV-4"
+      ]
+    },
+    "service": {
+      "type": "string"
+    },
+    "startTime": {
+      "type": "string"
+    },
+    "endTime": {
+      "type": "string"
+    },
+    "customersAffected": {
+      "type": "integer"
+    },
+    "rootCause": {
+      "type": "string"
+    },
+    "resolution": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "open",
+        "mitigated",
+        "resolved"
+      ]
+    },
+    "actions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 2
+    }
+  }
+}

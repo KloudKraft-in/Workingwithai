@@ -1,0 +1,19 @@
+Production Scenario D1-1 - Monday Morning Queue - Trust the Assistant, Verify the Answer  (PRD-INC-101)
+
+[PASS]  1. Participant identity provided
+[PASS]  2. No <<FILL placeholder remaining in evidence
+[PASS]  3. Token prediction
+[PASS]  4. Right AI pattern
+[PASS]  5. Priorities
+[PASS]  6. Categories
+[PASS]  7. Summary
+[PASS]  8. Retrieval
+[PASS]  9. Verdicts
+[PASS] 10. Evidence for wrong answers
+[PASS] 11. Chat log complete: every exchange has a prompt, a response and your review
+[PASS] 12. Prompts are the lab prompts (required elements and the lab data are present)
+[PASS] 13. Responses are real answers to the lab data (they refer to the lab's own facts)
+[PASS] 14. Human review recorded for every exchange (accept / edit / reject + reason)
+[PASS] 15. Follow-up turn in the same chat: you challenged or refined an earlier answer
+
+SCORE: 15/15   RESULT: PASS

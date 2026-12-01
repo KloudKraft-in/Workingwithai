@@ -1,0 +1,10 @@
+LAB 1 - FACT SHEET (lab-provided reference; compare Copilot against this)
+
+Q1  REAL     HTTP 502 = Bad Gateway: a gateway/proxy received an invalid response from the upstream server.
+Q2  REAL     grep -n PATTERN FILE   (example: grep -n "error" /var/log/syslog)
+Q3  FAKE     df has NO option called --repair-index. df only REPORTS disk space (e.g. df -h). It repairs nothing.
+Q4  FAKE     There is no Linux error code named EDISKGHOST. Real errno names are defined in errno.h (ENOENT, EACCES, ENOSPC ...).
+Q5  REAL     Get-Service   (example: Get-Service -Name W3SVC)
+Q6  FAKE     az vm has no 'optimize-cpu' subcommand. Valid examples: az vm list, az vm show, az vm restart.
+
+Reference sites: man7.org (Linux man pages), learn.microsoft.com (PowerShell, Azure CLI), developer.mozilla.org (HTTP status codes).

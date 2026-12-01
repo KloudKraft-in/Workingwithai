@@ -1,0 +1,5 @@
+KB-002  Clearing disk space on application servers
+Purpose: free space when a disk alert fires.
+1. Run: df -h to find the full mount.
+2. Compress logs older than 7 days with logrotate.
+3. Never delete files under /var/lib/app without a change ticket.

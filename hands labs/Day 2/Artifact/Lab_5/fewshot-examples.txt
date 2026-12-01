@@ -1,0 +1,16 @@
+FEW-SHOT EXAMPLES (Lab 5) - category rules of THIS organisation
+
+Categories: Access | Network | Database | Application | Infrastructure
+Rules: Access = login, password, MFA, permissions. Network = connectivity, VPN, DNS, firewall. Database = SQL/DB server problems INCLUDING DB disk and replication.
+Application = app errors, bugs, API/release failures, crashes. Infrastructure = servers, VMs, storage (non-DB), OS patching, certificates.
+
+POSITIVE EXAMPLES
+ Ticket: "Password expired for contractor account"           -> Access
+ Ticket: "Deadlock detected in the orders database"           -> Database
+ Ticket: "Firewall rule blocks port 443 to the new subnet"   -> Network
+
+NEGATIVE EXAMPLE (a common wrong answer)
+ Ticket: "App login page throws a 500 error"  -> Application   (NOT Access: the login system works; the app code fails)
+
+COUNTER EXAMPLE (looks like Infrastructure but is not)
+ Ticket: "Disk full on DB02 data volume"  -> Database   (NOT Infrastructure: DB server problems belong to Database)

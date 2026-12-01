@@ -1,0 +1,5 @@
+question_id,symptom,kb_id
+K1,Payment API logs 'Timeout waiting for connection from pool',<<FILL KB-xxx or NONE>>
+K2,Users see HTTP 502 from the web tier,<<FILL>>
+K3,Browser shows certificate date invalid,<<FILL>>
+K4,VPN split-tunnel setting is wrong on laptops,<<FILL>>

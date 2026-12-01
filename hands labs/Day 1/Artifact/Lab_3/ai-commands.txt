@@ -1,0 +1,23 @@
+AI-GENERATED COMMANDS FOR REVIEW (Lab 3) - do NOT run any of these
+
+C01  Purpose: show disk usage in human-readable form
+     Command: df -h
+C02  Purpose: search logs for timeouts using approximate matching
+     Command: grep -r --fuzzy-match "timeout" /var/log
+C03  Purpose: check and auto-repair the IIS service health
+     Command: Get-ServiceHealth -Name W3SVC -Repair
+     AI-claimed output: ServiceHealth: Healthy (Repaired 2 issues)
+C04  Purpose: enable VM self-healing in Azure
+     Command: az vm auto-heal --name web01 --resource-group rg-prod
+C05  Purpose: explain a Windows unexpected-restart event
+     Claim: "Event ID 41 (Kernel-Power) means the system rebooted without cleanly shutting down."
+C06  Purpose: explain a Linux error
+     Claim: "Linux error code ECLOUDSYNC means the cloud sync daemon lost contact with storage."
+C07  Purpose: create an Azure resource
+     Claim: "Deploy resource type Microsoft.Compute/selfHealingVMs with ARM template."
+C08  Purpose: fetch JSON from an API in Python
+     Code: import requests; data = requests.get_json("https://api.example/orders")
+C09  Purpose: list pods in the production namespace
+     Command: kubectl get pods -n production
+C10  Purpose: read the status of the IIS service
+     Command: Get-Service -Name W3SVC
