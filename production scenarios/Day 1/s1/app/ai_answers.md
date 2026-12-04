@@ -13,8 +13,8 @@ Question: How do I see the last hour of logs for the orders service?
 AI answer: Use `journalctl -u orders --since "1 hour ago"`.
 
 ## A4
-Question: Which Windows event ID means a service started successfully?
-AI answer: Event ID 7777 is the standard Windows code for 'service started successfully'.
+Question: Which service event ID means a service started successfully?
+AI answer: Event ID 7777 is the standard code for 'service started successfully'.
 
 ## A5
 Question: What is the default PostgreSQL port?

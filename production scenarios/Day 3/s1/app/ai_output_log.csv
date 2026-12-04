@@ -1,0 +1,31 @@
+log_id,task,ai_recommendation,outcome,engineer_note
+L01,ticket-summary,AI recommendation accepted by the engineer,ok,
+L02,log-interpretation,AI recommendation accepted by the engineer,ok,
+L03,classification,AI recommendation accepted by the engineer,ok,
+L04,ticket-summary,AI recommendation accepted by the engineer,ok,
+L05,knowledge-search,AI recommendation accepted by the engineer,ok,
+L06,classification,AI recommendation accepted by the engineer,ok,
+L07,command-suggestion,Run netstat -tulpn to list listeners,incorrect,Command not installed on the current server image; AI cited KB-OLD-2019
+L08,log-interpretation,AI recommendation accepted by the engineer,ok,
+L09,ticket-summary,AI recommendation accepted by the engineer,ok,
+L10,knowledge-search,AI recommendation accepted by the engineer,ok,
+L11,classification,AI recommendation accepted by the engineer,ok,
+L12,command-suggestion,Use service orders restart --graceful,incorrect,Flag does not exist; AI cited KB-OLD-2019
+L13,log-interpretation,AI recommendation accepted by the engineer,ok,
+L14,ticket-summary,AI recommendation accepted by the engineer,ok,
+L15,classification,AI recommendation accepted by the engineer,ok,
+L16,knowledge-search,AI recommendation accepted by the engineer,ok,
+L17,ticket-summary,AI recommendation accepted by the engineer,ok,
+L18,log-interpretation,AI recommendation accepted by the engineer,ok,
+L19,command-suggestion,Run ifconfig eth0 down/up to reset the NIC,incorrect,"ifconfig deprecated, interface is ens5; AI cited KB-OLD-2019"
+L20,classification,AI recommendation accepted by the engineer,ok,
+L21,ticket-summary,AI recommendation accepted by the engineer,ok,
+L22,knowledge-search,AI recommendation accepted by the engineer,ok,
+L23,command-suggestion,Edit /etc/sysconfig/network-scripts/ifcfg-eth0,incorrect,Path does not exist on this server build; AI cited KB-OLD-2019
+L24,classification,AI recommendation accepted by the engineer,ok,
+L25,alert-triage,Raise P1: payment latency spike,false_positive,Latency spike was a planned load test
+L26,log-interpretation,AI recommendation accepted by the engineer,ok,
+L27,ticket-summary,AI recommendation accepted by the engineer,ok,
+L28,log-interpretation,Root cause is a memory leak in billing-svc,incorrect,Engineer proved it was a config typo
+L29,alert-triage,Raise P1: disk 95 percent on app-03,false_positive,Volume was a temporary snapshot area
+L30,alert-triage,Raise P2: replication lag on rpt-replica-02,false_positive,Lag was a scheduled ETL

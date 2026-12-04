@@ -14,4 +14,4 @@ Replace each item with a clear placeholder. Keep everything an engineer needs to
 | client-ip | customer IP addresses | [CLIENT_IP] |
 
 KEEP: timestamps, service and component names, error codes (ERR_...), pool counts, order numbers, release numbers, change numbers.
-Self-check: python app/tools/scan_sensitive.py work/sanitized.log   (must print CLEAN)
+Self-check: search your cleaned copy for each type - 0 matches left.

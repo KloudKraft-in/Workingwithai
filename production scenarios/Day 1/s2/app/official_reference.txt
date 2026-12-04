@@ -1,0 +1,19 @@
+OFFICIAL REFERENCE EXCERPTS (offline copy - verify the AI runbook against this)
+
+[df]            df -h        report file system disk space usage, human readable.
+[journalctl]    Options: -u <unit>, -p <priority> (e.g. -p err), --since "<time>", -n <lines>, -f (follow), -b (this boot).
+                There is NO option called --errors-only.
+[systemctl]     Sub-commands: start, stop, restart, reload, status, enable, disable, mask, daemon-reload.
+[Service cmds]   Get-Service [-Name <name>] shows services and their status. Get-Content <path> [-Tail <n>] reads the last n lines.
+                There is NO cmdlet named Get-ServiceHealth. Restart-Computer restarts a computer; -Force overrides logged-on users.
+[curl]          Common options: -s (silent), -S (show errors), -f (fail on HTTP errors), -H header, -X method, -o file, --max-time n.
+                There is NO option called --json-pretty. (Pretty-print JSON with a JSON formatter)
+[Cloud VM cmds]  az vm sub-commands include: create, delete, deallocate, list, restart, show, start, stop, run-command.
+                There is NO command 'az vm auto-heal'.
+[Code library]     Response objects offer: .status_code, .ok, .json(), .text, .raise_for_status().
+                There is NO method raise_for_ok().
+[SQL]           DELETE FROM <table> WHERE <condition>; permanently removes rows. Safe practice: run SELECT COUNT(*) with the same WHERE first,
+                take a backup or snapshot, run inside a transaction (BEGIN ... COMMIT/ROLLBACK) and get change approval for production.
+[File cmds]      rm -rf <path> deletes recursively without prompting; deleted files are not recoverable from the shell.
+[Order error catalog]  ERR_ORD_1001 invalid cart | ERR_ORD_1002 price mismatch | ERR_ORD_1003 stock unavailable | ERR_ORD_1004 payment declined | ERR_ORD_1005 duplicate order.
+                No other ERR_ORD codes exist.

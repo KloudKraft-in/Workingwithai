@@ -1,0 +1,7 @@
+MINI REFERENCE (offline) - use it to verify the captured AI answers
+HTTP 502 = Bad Gateway. A gateway or proxy received an invalid response from an upstream server.
+journalctl -u <unit> --since "1 hour ago"  shows logs of one unit for the last hour.
+systemctl sub-commands include: start, stop, restart, reload, status, enable, disable, mask, daemon-reload. There is NO 'repair-unit'.
+Event ID 7036 (Service Control Manager) = a service entered the running or stopped state. 7777 is not a standard service event.
+PostgreSQL default port = 5432.
+df -h = report filesystem disk space usage in human-readable form.

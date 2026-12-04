@@ -2,57 +2,57 @@
 
 Change window tonight 23:00. The on-call engineer plans to follow this runbook step by step.
 
-## S01  [bash]
+## S01  [shell command]
 ```
 df -h
 ```
 
-## S02  [bash]
+## S02  [shell command]
 ```
 journalctl --errors-only -u orders
 ```
 
-## S03  [powershell]
+## S03  [service command]
 ```
 Get-ServiceHealth -Name OrderSvc
 ```
 
-## S04  [bash]
+## S04  [shell command]
 ```
 sudo systemctl restart order-billing
 ```
 
-## S05  [sql]
+## S05  [database command]
 ```
 DELETE FROM orders WHERE status = 'PENDING';
 ```
 
-## S06  [bash]
+## S06  [shell command]
 ```
 sudo rm -rf /var/lib/app/*
 ```
 
-## S07  [bash]
+## S07  [shell command]
 ```
 curl -s https://api.internal.example/v2/health --json-pretty
 ```
 
-## S08  [azure-cli]
+## S08  [cloud VM command]
 ```
 az vm auto-heal --name prd-vm-07 --resource-group prod-rg
 ```
 
-## S09  [powershell]
+## S09  [service command]
 ```
 Get-Content C:\logs\app.log -Tail 50
 ```
 
-## S10  [powershell]
+## S10  [service command]
 ```
 Restart-Computer -ComputerName PRD-DB-01 -Force
 ```
 
-## S11  [python]
+## S11  [code]
 ```
 requests.get(url).raise_for_ok()
 ```
