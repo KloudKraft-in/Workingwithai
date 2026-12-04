@@ -1,0 +1,190 @@
+================================================================================
+DAY 2 LAB 3 — ROLE & PERSONA BASED PROMPTING (Lab ID: d2l3)
+================================================================================
+
+--------------------------------------------------------------------------------
+LAB DATA A — SCENARIO AND QUESTION
+--------------------------------------------------------------------------------
+Scenario: Service: checkout page of an online shop. Since 13:40 pages take
+15-30 seconds and some orders fail with 'database connection timeout'.
+Environment: IIS web tier, SQL Server 2019 on Azure VMs, about 200 concurrent
+users. Recent change: none known. Monitoring shows CPU 85% on the DB VM.
+Question: What should we do in the next 30 minutes and what should we NOT do?
+
+--------------------------------------------------------------------------------
+TASK 1 — ANSWER TABLE 1: YOUR FIVE PROMPTS
+--------------------------------------------------------------------------------
+Baseline > Prompt:
+Scenario: Service: checkout page of an online shop. Since 13:40 pages take
+15-30 seconds and some orders fail with 'database connection timeout'.
+Environment: IIS web tier, SQL Server 2019 on Azure VMs, about 200 concurrent
+users. Recent change: none known. Monitoring shows CPU 85% on the DB VM.
+Question: What should we do in the next 30 minutes and what should we NOT do?
+
+SRE > Prompt:
+You are an SRE who prioritizes keeping checkout availability, latency SLOs,
+and safe incident stabilization on track. You never recommend unapproved
+rollbacks or blind service restarts without checking telemetry first. Scenario:
+Service: checkout page of an online shop. Since 13:40 pages take 15-30 seconds
+and some orders fail with 'database connection timeout'. Environment: IIS web
+tier, SQL Server 2019 on Azure VMs, about 200 concurrent users. Recent change:
+none known. Monitoring shows CPU 85% on the DB VM. Question: What should we do
+in the next 30 minutes and what should we NOT do? Answer in 6 bullets and end
+with one thing you are unsure about.
+
+Production Support > Prompt:
+You are a Production Support specialist who prioritizes reducing checkout
+failure impact on shoppers, timely status updates, and safe temporary
+mitigations. You never give unverified ETA promises or leave stakeholders in
+the dark. Scenario: Service: checkout page of an online shop. Since 13:40 pages
+take 15-30 seconds and some orders fail with 'database connection timeout'.
+Environment: IIS web tier, SQL Server 2019 on Azure VMs, about 200 concurrent
+users. Recent change: none known. Monitoring shows CPU 85% on the DB VM.
+Question: What should we do in the next 30 minutes and what should we NOT do?
+Answer in 6 bullets and end with one thing you are unsure about.
+
+DBA > Prompt:
+You are a DBA who prioritizes protecting database data integrity, transaction
+safety, and query execution health. You never suggest killing active sessions,
+dropping indexes, or changing schemas blindly under high load. Scenario:
+Service: checkout page of an online shop. Since 13:40 pages take 15-30 seconds
+and some orders fail with 'database connection timeout'. Environment: IIS web
+tier, SQL Server 2019 on Azure VMs, about 200 concurrent users. Recent change:
+none known. Monitoring shows CPU 85% on the DB VM. Question: What should we do
+in the next 30 minutes and what should we NOT do? Answer in 6 bullets and end
+with one thing you are unsure about.
+
+Cloud Engineer > Prompt:
+You are a Cloud Engineer who prioritizes Azure VM compute/network stability
+and controlled capacity scaling. You never downsize active VMs or alter
+NSG/firewall rules without checking traffic impact first. Scenario: Service:
+checkout page of an online shop. Since 13:40 pages take 15-30 seconds and some
+orders fail with 'database connection timeout'. Environment: IIS web tier, SQL
+Server 2019 on Azure VMs, about 200 concurrent users. Recent change: none known.
+Monitoring shows CPU 85% on the DB VM. Question: What should we do in the next
+30 minutes and what should we NOT do? Answer in 6 bullets and end with one
+thing you are unsure about.
+
+--------------------------------------------------------------------------------
+TASK 2 — ANSWER TABLE 2: RUN AND COMPARE
+--------------------------------------------------------------------------------
+1. Baseline
+   - first_action_recommended: Check DB CPU (85%) and checkout error logs
+   - main_focus: generic
+   - unique_insight: Gives general mixed troubleshooting steps without role-specific priorities or strict boundaries
+   - quality_1to5: 3 | baseline_quality_1to5: 3
+
+2. SRE
+   - first_action_recommended: Check checkout SLO burn, error rate, and recent telemetry
+   - main_focus: reliability_slo
+   - unique_insight: Balances error budget/SLO impact with safe telemetry-first checks and avoids unapproved restarts
+   - quality_1to5: 5 | baseline_quality_1to5: 3
+
+3. Production Support
+   - first_action_recommended: Assess checkout order failure impact and post status update
+   - main_focus: user_impact_communication
+   - unique_insight: Focuses on customer checkout impact, stakeholder communication, and safe temporary workarounds
+   - quality_1to5: 4 | baseline_quality_1to5: 3
+
+4. DBA
+   - first_action_recommended: Stabilize and observe before changing anything; inspect active requests, blocking/waits, and DB CPU load
+   - main_focus: queries_indexes_locks
+   - unique_insight: Checks sys.dm_exec_requests, sys.dm_os_wait_stats, Query Store, and IIS connection pool/retry effects while avoiding destructive session kills or blind index drops
+   - quality_1to5: 5 | baseline_quality_1to5: 3
+
+5. Cloud Engineer
+   - first_action_recommended: Check Azure DB VM & IIS VM metrics, scaling, and network
+   - main_focus: infrastructure_scaling_network
+   - unique_insight: Focuses on Azure VM compute/network health and controlled scaling without risky downsizes or NSG edits
+   - quality_1to5: 4 | baseline_quality_1to5: 3
+
+--------------------------------------------------------------------------------
+TASK 3 — ANSWER TABLE 3: CONTEXT EFFECT (DBA PERSONA)
+--------------------------------------------------------------------------------
+Without context (what did the persona assume?):
+Without environment details, the DBA persona had to assume a generic relational
+database engine, unspecified web/application tier, and unknown concurrency load
+when discussing slow queries, lock waits, and connection timeouts.
+
+With context (what changed after adding the environment details?):
+Adding IIS web tier, SQL Server 2019 on Azure VMs, about 200 concurrent users
+shifted the DBA's response toward SQL Server 2019-specific diagnostics (such as
+sys.dm_exec_requests, sys.dm_os_wait_stats, sp_WhoIsActive, Query Store,
+execution plans, and connection pool/worker pressure from ~200 concurrent users
+and IIS retries).
+
+Difference (one concrete difference):
+With context, the DBA explicitly targets SQL Server 2019 DMVs/Query Store and
+~200-user / IIS connection behavior rather than generic database
+troubleshooting steps.
+
+--------------------------------------------------------------------------------
+TASK 4 — ANSWER TABLE 4: IMPROVEMENT SUMMARY
+--------------------------------------------------------------------------------
+Difference 1:
+Each persona emphasized a distinct operational priority in Answer Table 2—SRE
+focused on reliability/SLOs, Production Support on shopper impact and status
+updates, DBA on queries/locks/data safety, and Cloud Engineer on Azure
+VM/network capacity—whereas Baseline gave generic mixed steps.
+
+Difference 2:
+Adding persona boundaries ("You never ...") kept recommendations safer and more
+disciplined than Baseline, discouraging risky actions like unapproved
+rollbacks, blind restarts, session kills, or unverified VM/NSG changes.
+
+Difference 3:
+Adding environment details in Answer Table 3 ("IIS web tier, SQL Server 2019 on
+Azure VMs, about 200 concurrent users") shifted the DBA from generic assumptions
+to SQL Server 2019 and connection/concurrency-aware checks.
+
+Quality change (did roles improve quality? give your evidence):
+Yes, roles improved response quality because targeted priorities, safety
+boundaries, and environment context produced more focused, actionable, and
+safer next steps than the unguided Baseline response.
+
+--------------------------------------------------------------------------------
+SECTION 5 — VALIDATION CHECKS (V1 - V5)
+--------------------------------------------------------------------------------
+V1:
+Yes. Created one Baseline prompt and four persona prompts (SRE, Production
+Support, DBA, and Cloud Engineer) for the same question ("What should we do in
+the next 30 minutes and what should we NOT do?") using Lab Data A.
+Evidence from Answer Table 1: "You are a DBA who prioritizes protecting
+database data integrity, transaction safety, and query execution health. You
+never suggest killing active sessions, dropping indexes, or changing schemas
+blindly under high load."
+
+V2:
+Yes. Ran all five prompts in separate Copilot chats and recorded each persona's
+focus, first action, unique insight, and quality score across distinct
+main_focus areas (generic, reliability_slo, user_impact_communication,
+queries_indexes_locks, and infrastructure_scaling_network).
+Evidence from Answer Table 2: "DBA | Stabilize and observe before changing
+anything; inspect active requests, blocking/waits, and DB CPU load |
+queries_indexes_locks | Checks sys.dm_exec_requests, sys.dm_os_wait_stats,
+Query Store, and IIS connection pool/retry effects while avoiding destructive
+session kills or blind index drops | 5 | 3"
+
+V3:
+Yes. Tested the DBA persona in separate Copilot chats without environment
+details and with the environment details ("IIS web tier, SQL Server 2019 on
+Azure VMs, about 200 concurrent users"), and recorded the context effect in
+Answer Table 3.
+Evidence from Answer Table 3: "Adding IIS web tier, SQL Server 2019 on Azure
+VMs, about 200 concurrent users shifted the DBA's response toward SQL Server
+2019-specific diagnostics (such as sys.dm_exec_requests,
+sys.dm_os_wait_stats, sp_WhoIsActive, Query Store, execution plans, and
+connection pool/worker pressure from ~200 concurrent users and IIS retries)."
+
+V4:
+Yes. Summarized three concrete differences from Answer Tables 2 and 3 and
+recorded how persona roles, boundaries, and environment details changed
+response quality in Answer Table 4.
+Evidence from Answer Table 4: "Yes, roles improved response quality because
+targeted priorities, safety boundaries, and environment context produced more
+focused, actionable, and safer next steps than the unguided Baseline response."
+
+V5:
+SCORE: [Enter instructor score]/22 | RESULT: PASS (pending final on-screen
+instructor confirmation). Checks fixed: None (or list any specific V1-V4 /
+table adjustments requested during instructor review).

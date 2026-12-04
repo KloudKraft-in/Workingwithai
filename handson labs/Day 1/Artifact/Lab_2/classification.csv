@@ -1,7 +1,0 @@
-ticket_id,priority,category,reason
-TKT-101,P1,Application,"Production outage on Payment API and checkout affecting ALL customers with no workaround."
-TKT-102,P3,Hardware,"Single user unable to print on floor-3 printer, and a floor-2 printer workaround exists."
-TKT-103,P2,Performance,"Major dashboard slowness and timeouts affecting a subset of ~20 finance users with no workaround."
-TKT-104,P4,Request,"Standard service request from HR to add a new joiner to the Ops-DL mailing list."
-TKT-105,P1,Security,"Suspected security breach with multiple domain admin logins from an unknown country."
-TKT-106,P4,Application,"Cosmetic-only blurry intranet footer logo issue with no functional service impact."

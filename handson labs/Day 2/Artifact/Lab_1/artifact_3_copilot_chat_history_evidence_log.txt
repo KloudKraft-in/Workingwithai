@@ -1,0 +1,30 @@
+================================================================================
+ARTIFACT 3: COPILOT CHAT HISTORY EVIDENCE LOG
+Navigation: Menu > History
+================================================================================
+
+1. BEFORE PROMPTS (BASELINE EVIDENCE FOR V1 & V2)
+[Chat Entry 1 — W1 Original]
+Prompt: "Fix the server."
+Copilot Response Summary: Asked for server OS (Windows/Linux), broken service symptoms, error messages, recent changes, and diagnostic outputs (uname -a, systemctl --failed, journalctl -xe).
+Finding: Missing context forced Copilot to guess what "the server" is.
+
+[Chat Entry 2 — W2 Original]
+Prompt: "Check the nginx error log on web01 for errors from the last hour."
+Copilot Response Summary: Stated it cannot directly access web01 and provided shell commands (awk, tail, journalctl) to run and paste back.
+Finding: Missing read-only operational scope and 09:10 HTTP 502 incident context.
+
+2. AFTER PROMPTS (REWRITTEN EVIDENCE FOR V3 & V4)
+[Chat Entry 3 — W1 Rewritten]
+Context Used: web01 (nginx), HTTP 502 since 09:10, Ticket TKT-2205.
+Copilot Response Summary: Structured into 1. Likely Causes, 2. Safe Checks, 3. Next Steps, Assumptions, and Must Be Verified on web01 Before Taking Action (9 verification checks).
+
+[Chat Entry 4 — W3 Rewritten RCA]
+Context Used: web01 (nginx), HTTP 502 since 09:10, Ticket TKT-2205.
+Copilot Response Summary: Structured into Summary, Impact, and Root Cause; separated Confirmed Facts from Hypotheses (Not Confirmed Facts) and listed 7 required evidence items to confirm root cause.
+
+3. SCREENSHOT ATTACHMENT CHECKLIST
+[ ] Screenshot A: Answer Table 1 (Y/N per part) + Menu > History (W1 & W6)
+[ ] Screenshot B: Answer Table 2 + Copilot clarifying/guessing response on W1/W2
+[ ] Screenshot C: Answer Table 3 (Rewritten prompts W1–W4)
+[ ] Screenshot D: Answer Table 4 (Before/After scores) + Rewritten W1/W3 response

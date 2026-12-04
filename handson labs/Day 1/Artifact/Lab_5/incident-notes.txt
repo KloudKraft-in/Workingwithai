@@ -1,9 +1,0 @@
-INCIDENT NOTES - INC-2026-1127-01 (sanitized, fictitious)
-
-Service: Payment API / Checkout
-Reported by: Monitoring alert PAY-5XX-HIGH at 09:15, customers reported failed payments from 09:10.
-Impact: All customers saw errors when paying. Checkout unavailable for about 16 minutes (09:10-09:26).
-Recent change: CHG-6101 at 09:05 reduced the database connection pool from 50 to 5 on payment-api.
-Actions: On-call acknowledged at 09:17, identified pool exhaustion, requested rollback of CHG-6101 at 09:24.
-Result: Pool restored to 50, error rate fell from 92% to 1% by 09:26. Monitoring alert resolved.
-Open points: Why was the pool reduced? Was CHG-6101 tested under load? No approval record attached.

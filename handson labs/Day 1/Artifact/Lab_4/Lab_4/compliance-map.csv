@@ -1,5 +1,0 @@
-scenario_id,scenario,framework,action
-S1,Customer card numbers appear in an application log,PCI DSS,mask card numbers before prompt
-S2,Email addresses and phone numbers of EU customers in a ticket,GDPR,remove personal data from prompt
-S3,An API key was pasted into an AI chat,Internal secrets policy,rotate exposed API keys immediately
-S4,Patient health details of a US hospital client in a ticket,HIPAA,redact patient health details now

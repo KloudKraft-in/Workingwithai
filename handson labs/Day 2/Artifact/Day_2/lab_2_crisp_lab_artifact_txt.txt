@@ -1,0 +1,88 @@
+================================================================================
+DAY 2 LAB 2 — CRISP PROMPT FRAMEWORK (COMPLETE LAB ARTIFACT)
+================================================================================
+
+1. ANSWER TABLE 1 — YOUR CRISP PROMPTS
+--------------------------------------------------------------------------------
+[Ticket Analysis — TKT-2201]
+- Context: Ticket TKT-2201 on service invoice-portal, opened at 08:55; finance
+  users cannot download invoices since about 08:40 ('Request timed out'),
+  affecting ~40 users before month-end close at noon, after CHG-7001 (index
+  rebuild on invoices table) at 08:30.
+- Role: You are a Production Support Lead who prioritizes safe triage and
+  month-end close readiness.
+- Instruction: Identify the most likely causes of the invoice download timeouts
+  and provide the next safe actions.
+- Specifics: Concise bulleted list, maximum 150 words, read-only checks first,
+  do not run commands or suggest destructive system changes.
+- Proof: Quote the ticket sentence that supports each finding, list your
+  assumptions, and give a confidence (low/medium/high).
+
+[Log Investigation — invoice-portal / invoice-db (08:38:11 to 08:46:10)]
+- Context: Logs for service invoice-portal and invoice-db between 08:38:11 and
+  08:46:10 showing slow queries, database lock waits on invoices, 30s request
+  timeouts, and p95 latency rising to 28.4s (baseline 1.5s).
+- Role: You are a Production Support / SRE Investigator analyzing incident logs
+  safely.
+- Instruction: Explain why error and latency entries appear in the log and what
+  read-only log/database checks should be reviewed next.
+- Specifics: Concise bulleted list, maximum 150 words, read-only analysis only,
+  no commands or destructive changes.
+- Proof: Quote supporting log lines, state assumptions, and provide confidence
+  (low/medium/high).
+
+[Incident Response — INC-2210 First 15 Minutes]
+- Context: Incident INC-2210 where invoice-portal is down for all users since
+  10:02 with load balancer returning HTTP 503 after deployment CHG-7002 (build
+  5.1) at 09:55, while database and network dashboards appear normal.
+- Role: You are a Production Support Lead acting as first responder for a
+  critical portal outage.
+- Instruction: Provide an action plan for the first 15 minutes of incident
+  INC-2210.
+- Specifics: Maximum 6 steps, list read-only checks first, mark any proposed
+  change as [CHANGE], and do not instruct running commands.
+- Proof: Quote the incident brief sentence supporting each step, list your
+  assumptions, and give a confidence (low/medium/high).
+
+2. ANSWER TABLE 2 — CRISP RESULTS
+--------------------------------------------------------------------------------
+- Ticket analysis: used_all_5_elements = Y | evidence_cited_by_copilot = Y |
+  quality_1to5 = 4 | one_improvement = Tighten word cap or enforce exact timestamp
+  checks
+- Log investigation: used_all_5_elements = Y | evidence_cited_by_copilot = Y |
+  quality_1to5 = 5 | one_improvement = Maintain chronological order of quoted log
+  lines
+- Incident response: used_all_5_elements = Y | evidence_cited_by_copilot = Y |
+  quality_1to5 = 5 | one_improvement = Add explicit target timestamps (e.g., 0-2
+  min, 2-5 min) to each step
+
+3. ANSWER TABLE 3 — WEAK VS CRISP
+--------------------------------------------------------------------------------
+- Weak prompt tested (A, B or C): C
+- Observation (specificity, evidence, safety): The CRISP answer stayed concise
+  (up to 6 steps), listed read-only checks first, explicitly tagged proposed
+  changes with [CHANGE], and paired each point with an exact quote from the
+  brief, assumptions, and confidence ratings, whereas Weak prompt C gave a long
+  15-minute runbook with rollback and fix-forward steps without step-by-step
+  quotes, assumptions, confidence levels, or [CHANGE] labels.
+
+4. VALIDATION CHECKS (V1 - V5)
+--------------------------------------------------------------------------------
+- V1: Yes. Evidence from Answer Table 1 (TKT-2201): "finance users cannot
+  download invoices since about 08:40 ('Request timed out'), affecting ~40
+  users before month-end close at noon, after CHG-7001 (index rebuild on
+  invoices table) at 08:30."
+- V2: Yes. Evidence from Answer Table 1 (invoice-portal log): "Logs for service
+  invoice-portal and invoice-db between 08:38:11 and 08:46:10 showing slow
+  queries, database lock waits on invoices, 30s request timeouts, and p95
+  latency rising to 28.4s (baseline 1.5s)."
+- V3: Yes. Evidence from Answer Table 1 (INC-2210): "invoice-portal is down for
+  all users since 10:02 with load balancer returning HTTP 503 after deployment
+  CHG-7002 (build 5.1) at 09:55, while database and network dashboards appear
+  normal."
+- V4: Yes. Evidence from Answer Table 2 / Answer Table 3: All three CRISP
+  prompts used all five elements and produced answers quoting ticket/log/brief
+  text with explicit assumptions and confidence ratings, whereas the weak
+  prompt produced a generic/longer response without per-finding quotes,
+  assumptions, or safety labels.
+- V5: SCORE: [XX]/24, RESULT: [PASS/FAIL], Fixed checks: [none or list check IDs]

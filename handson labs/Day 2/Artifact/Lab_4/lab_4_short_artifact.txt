@@ -1,0 +1,19 @@
+LAB ARTIFACT — DAY 2 LAB 4 (d2l4)
+Title: Structured Output Generation: JSON, Markdown and Tables
+Platform: Azure AI Foundry (ai.azure.com) | Project: proj-irun-d2l4
+Model: gpt-5-mini | Temperature: 0.2 | Max tokens: 800
+
+TASKS COMPLETED
+- Task 1: Configured Chat playground (gpt-5-mini, temp 0.2, max tokens 800, no invented facts).
+- Task 2: Generated schema-conformant raw JSON for INC-3301; passed self-checks (Tables 2 & 3).
+- Task 3: Created Markdown RCA with 6 H2 headings and 7-row Time | Event table (Table 4).
+- Task 4: Built 7-row troubleshooting table (read-only first, explicit Risk notes) (Table 5).
+- Task 5: Ran 3 consistency runs with Clear chat; >=2 parsed valid JSON with matching keys (Table 6).
+
+VALIDATIONS (V1–V6)
+- V1: Yes ("Temperature: 0.2" — Table 1).
+- V2: Yes ('"incident_id": "INC-3301"' — Table 2; all Y — Table 3).
+- V3: Yes ("| 14:40 | DBA finds missing index on inventory.stock_level after schema migration CHG-7420 (applied 14:15). |" — Table 4).
+- V4: Yes (7-row checklist with Risk notes on change steps — Table 5).
+- V5: Yes ("| 1 | Y | Y | Valid raw JSON with { and }, no code fences, all 8 schema keys present (INC-3301, Resolved). |" — Table 6).
+- V6: Pending instructor grading in Section 5.2 (PASS requires >= 22/27 and all [CRITICAL] checks).

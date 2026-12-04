@@ -1,0 +1,28 @@
+================================================================================
+ARTIFACT 4: VALIDATION CHECKS LOG (V1–V5)
+Lab 1 — Prompt Anatomy: Analyzing and Rewriting Prompts
+================================================================================
+
+VALIDATION 1 (V1) — ANALYZE
+Question: Did you complete: Break each prompt into components. Quote one piece of evidence from Answer Table 1.
+PASS Criterion: W1 has only an instruction; W6 has five parts.
+Answer: Yes. Evidence from Answer Table 1: W1 has instruction = Y (with other parts N), and W6 has five parts marked Y (instruction, context, constraints, output_format, and verification; examples = N).
+
+VALIDATION 2 (V2) — MISSING PARTS IMPACT
+Question: Did you complete: See the cost of missing parts. Quote one piece of evidence from Answer Table 2.
+PASS Criterion: Copilot guesses what 'the server' is or invents an incident for the RCA.
+Answer: Yes. Evidence from Answer Table 2: When context and details were missing, Copilot had to ask clarifying questions or guess/assume server and incident details instead of working from confirmed facts.
+
+VALIDATION 3 (V3) — REWRITTEN PROMPTS
+Verification: Answer Table 3 completed for W1–W4 across all six prompt parts (Instruction, Context, Constraints, Examples, Output format, Verification) using web01 (nginx), HTTP 502 since 09:10, and TKT-2205.
+Status: Completed and verified with Answer Table 3 screenshot.
+
+VALIDATION 4 (V4) — SCORE IMPROVEMENT
+Question: Did you complete: Run one rewritten prompt and score the improvement. Quote one piece of evidence from Answer Table 4.
+PASS Criterion: After scores are higher for at least three prompts.
+Answer: Yes. Evidence from Answer Table 4: Across W1–W4 (W1 before_score = 2, after_score = 5; W2 before_score = 3, after_score = 5; W3 before_score = 2, after_score = 5; W4 before_score = 2, after_score = 5), after scores are higher for all four prompts.
+
+VALIDATION 5 (V5) — FINAL INSTRUCTOR REVIEW
+Question: What SCORE (out of 26) and RESULT did the instructor give, and which checks (if any) did you fix?
+PASS Criterion: RESULT: PASS (score 80% or more = 21/26 AND every [CRITICAL] check fully passed).
+Answer: Instructor Score: [SCORE]/26 | Result: [RESULT] | Checks fixed: [None / List checks].

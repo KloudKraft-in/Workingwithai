@@ -1,9 +1,0 @@
-template_id,name,use_case,version,owner
-T01,Incident analysis,<<FILL>>,<<FILL e.g. 1.0>>,<<FILL>>
-T02,Log review,<<FILL>>,<<FILL e.g. 1.0>>,<<FILL>>
-T03,Ticket summarization,<<FILL>>,<<FILL e.g. 1.0>>,<<FILL>>
-T04,RCA draft,<<FILL>>,<<FILL e.g. 1.0>>,<<FILL>>
-T05,Change validation,<<FILL>>,<<FILL e.g. 1.0>>,<<FILL>>
-T06,Knowledge search,<<FILL>>,<<FILL e.g. 1.0>>,<<FILL>>
-T07,Command safety review,<<FILL>>,<<FILL e.g. 1.0>>,<<FILL>>
-T08,Stakeholder status update,<<FILL>>,<<FILL e.g. 1.0>>,<<FILL>>

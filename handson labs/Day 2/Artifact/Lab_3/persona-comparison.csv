@@ -1,6 +1,0 @@
-persona,first_action_recommended,main_focus,unique_insight,quality_1to5,baseline_quality_1to5
-Baseline,"Confirm whether SQL Server CPU is driven by expensive queries, blocking, or connection storms",generic,"Gives a general checklist across SQL Server, batch jobs, IIS connectivity, and VM scaling.",3,3
-SRE,"Declare an incident and watch error rate, checkout latency, SQL timeouts, and IIS queue length",reliability_slo,"Prioritizes protecting the SLO and verifying whether saturation or blocking exists before making changes.",5,3
-Production Support,"Declare a high-severity incident, assign an incident commander, and notify stakeholders",user_impact_communication,"Focuses on customer checkout availability, stakeholder comms, and throttling non-checkout traffic as a workaround.",4,3
-DBA,"Check sys.dm_exec_requests, sys.dm_os_waiting_tasks, sys.dm_tran_locks, and blocking chains",queries_indexes_locks,"Identifies head blockers, specific waits (CXPACKET, LCK_M_*, THREADPOOL), and Query Store regressions without killing transactions.",5,3
-Cloud Engineer,"Check SQL Server wait stats alongside Azure VM metrics for CPU, disk latency, and IOPS",infrastructure_scaling_network,"Highlights Azure VM disk latency/IOPS metrics and notes that connection timeouts at ~200 users often point to leaked IIS pools.",5,3

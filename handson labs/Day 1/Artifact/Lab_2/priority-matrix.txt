@@ -1,8 +1,0 @@
-PRIORITY MATRIX (lab standard)
-
-P1  Production outage or data loss affecting many or all users, OR a suspected security breach.
-P2  Major degradation or outage for a SUBSET of users, no workaround available.
-P3  Single user or minor degradation, a workaround exists.
-P4  Service request, information request or cosmetic issue.
-
-CATEGORIES: Application | Hardware | Performance | Security | Request

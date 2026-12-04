@@ -1,4 +1,0 @@
-WEAK PROMPTS (Lab 2)
-A  Look at this ticket and tell me what to do.
-B  Why is the log full of errors?
-C  We have an outage, what now?

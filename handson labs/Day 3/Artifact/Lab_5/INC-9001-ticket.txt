@@ -1,4 +1,0 @@
-INC-9001 (fictitious)
-Customer portal returns HTTP 503 intermittently since 14:05. About 35% of requests fail. No workaround.
-Last change: CHG-8120 at 13:55 (deployment portal-app: JVM option changed). Service owner: Web Platform team.
-Priority matrix: P1 = outage for many/all users or security breach; P2 = major degradation for a subset, no workaround.

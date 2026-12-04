@@ -1,9 +1,0 @@
-INC-4101 (fictitious) Browser warning on portal.acme.example
-
-Symptom: users see NET::ERR_CERT_DATE_INVALID since 08:10 on 2026-11-27.
-Facts (grounding):
- - Host: web01 (Linux, nginx). Certificate file: /etc/nginx/ssl/portal.crt
- - The old certificate expired 2026-11-26. The renewed certificate was copied to /etc/nginx/ssl/portal.crt on 2026-11-26 (valid until 2027-11-26).
- - nginx has NOT been reloaded since 2026-11-20. 'nginx -t' reports the configuration is OK.
- - No firewall or network change was made. A change window is approved for reloads.
-Correct fix: validate the config (nginx -t), reload nginx (systemctl reload nginx), then verify the dates served (openssl s_client ... | openssl x509 -noout -dates).

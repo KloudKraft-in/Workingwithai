@@ -1,7 +1,0 @@
-task_id,task,best_pattern,why
-P1,Condense a 40-line email thread into 3 bullet points,Summarization,"Shortens a long email thread into key bullet points without inventing new facts."
-P2,Assign P1-P4 to an incoming ticket,Classification,"Assigns a single fixed priority label from a defined matrix to an incoming ticket."
-P3,Draft a rollback plan for a failed deployment,Generation,"Creates new structured procedural steps that require human review before execution."
-P4,Find what the runbook says about escalation time,Retrieval,"Extracts a specific grounded fact strictly from the provided runbook document."
-P5,"Label a new alert as Network, Database or Application",Classification,"Maps a new alert into one predefined category from a fixed list of three labels."
-P6,Give a manager a 2-line status of last night's incident,Summarization,"Condenses incident details into a brief two-line executive update keeping key facts."

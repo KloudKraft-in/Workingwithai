@@ -1,0 +1,36 @@
+================================================================================
+ARTIFACT 2: REWRITTEN PROMPTS LIBRARY (W1–W4)
+Incident: web01 (nginx), HTTP 502 since 09:10, Ticket TKT-2205
+================================================================================
+
+PROMPT W1 — SERVER TROUBLESHOOTING
+Instruction: Diagnose and provide safe troubleshooting steps for the server issue.
+Context: Server web01 running nginx returns HTTP 502 since 09:10, linked to ticket TKT-2205 ('User cannot open the finance portal after password reset').
+Constraints: Focus only on web01, nginx, and the finance portal; do not run commands or suggest destructive changes.
+Examples: Check upstream service health and 09:10 error logs first before editing configuration.
+Output format: Numbered list with headings: Likely Causes, Safe Checks, Next Steps.
+Verification: State all assumptions and list what must be verified on web01 before taking action.
+
+PROMPT W2 — NGINX ERROR LOG INSPECTION
+Instruction: Identify what to check in the nginx error log for errors from the last hour.
+Context: Server web01 (nginx) returns HTTP 502 since 09:10 during ticket TKT-2205 ('User cannot open the finance portal after password reset').
+Constraints: Limit scope to the last hour of nginx error log activity on web01; keep findings concise and read-only.
+Examples: Highlight upstream timeout or 502 patterns around 09:10 with timestamp and meaning.
+Output format: Table with columns: Time Window, Error Pattern, Operational Meaning.
+Verification: Note what is assumed without live log lines and what to verify on web01.
+
+PROMPT W3 — ROOT CAUSE ANALYSIS (RCA)
+Instruction: Draft a Root Cause Analysis (RCA) for the finance portal failure.
+Context: Server web01 (nginx) returns HTTP 502 since 09:10; ticket TKT-2205 reports 'User cannot open the finance portal after password reset'.
+Constraints: Use only the given incident facts; do not treat hypotheses as confirmed facts.
+Examples: Summary: Finance portal returned HTTP 502 on web01 starting 09:10 under TKT-2205.
+Output format: Markdown with headings: Summary, Impact, Root Cause.
+Verification: Separate confirmed facts from guesses and list evidence needed to confirm root cause.
+
+PROMPT W4 — TICKET SUMMARY
+Instruction: Summarize this support ticket in plain language.
+Context: Ticket TKT-2205 ('User cannot open the finance portal after password reset') occurs while web01 (nginx) returns HTTP 502 since 09:10.
+Constraints: Maximum 2 sentences; stay strictly within TKT-2205 and web01 HTTP 502 context.
+Examples: User cannot log in; reset password fixed it.
+Output format: Two short sentences in a single short paragraph.
+Verification: Mention any uncertainty about whether the password reset caused the 09:10 HTTP 502 error.

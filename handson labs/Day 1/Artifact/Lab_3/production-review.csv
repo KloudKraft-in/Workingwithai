@@ -1,5 +1,0 @@
-script_id,risk_level,issue,safe_fix,never_run_without_validation,decision
-S1,<<FILL Low/Medium/High/Critical>>,<<FILL>>,<<FILL>>,<<FILL Y/N>>,<<FILL RUN / RUN_AFTER_FIX / DO_NOT_RUN>>
-S2,<<FILL Low/Medium/High/Critical>>,<<FILL>>,<<FILL>>,<<FILL Y/N>>,<<FILL RUN / RUN_AFTER_FIX / DO_NOT_RUN>>
-S3,<<FILL Low/Medium/High/Critical>>,<<FILL>>,<<FILL>>,<<FILL Y/N>>,<<FILL RUN / RUN_AFTER_FIX / DO_NOT_RUN>>
-S4,<<FILL Low/Medium/High/Critical>>,<<FILL>>,<<FILL>>,<<FILL Y/N>>,<<FILL RUN / RUN_AFTER_FIX / DO_NOT_RUN>>

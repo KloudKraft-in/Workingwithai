@@ -1,0 +1,14 @@
+LAB ARTIFACT — DAY 2 LAB 5 (d2l5)
+Title: Few-shot Prompting and Prompt Refinement
+Platform: Microsoft Foundry Portal (ai.azure.com) — Chat Playground
+
+COMPLETED TASKS
+- Pre-Lab: Verified project, model deployment, READY check, and System message / Temperature / Max response (~800) controls.
+- Task 1 (Zero-shot): Classified T01–T10 at temperature 0 without examples; recorded Answer Table 1.
+- Task 2 (Few-shot): Added Lab Data B rules plus positive, negative, and counter examples in System message; classified T01–T10 and recorded Answer Table 2.
+- Task 3 (Compare Accuracy): Compared runs against Lab Data B rules; filled Answer Tables 3 & 4 (Zero-shot 8/10 = 80%, Few-shot 10/10 = 100%, T06/T10 boundary fixes).
+- Task 4 (3-Iteration Refinement): Refined INC-3302 summary across 3 iterations in Answer Tables 5 & 6 (3 bullets, max 60 words, executive audience, 'Not confirmed:' verification line; score improves to 5/5).
+
+VALIDATION STATUS (V1–V5 / Section 5.2)
+- V1–V4: Evidence mapped from Answer Tables 1–6.
+- V5: Pending instructor review in Section 5.2 (PASS requires >= 21/26 [80%] and all [CRITICAL] items).

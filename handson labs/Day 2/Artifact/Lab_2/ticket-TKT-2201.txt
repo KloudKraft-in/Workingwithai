@@ -1,4 +1,0 @@
-TKT-2201  (fictitious)
-Service: invoice-portal    Reporter: Finance Team Lead    Opened: 08:55
-Description: Finance users cannot download invoices since about 08:40. The page spins and then shows 'Request timed out'.
-About 40 users affected. Month-end close starts at noon. Workaround: none found. Last change: CHG-7001 (index rebuild on invoices table) at 08:30.

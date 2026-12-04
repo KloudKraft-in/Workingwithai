@@ -1,9 +1,0 @@
-INC-3301 (fictitious)  Orders API 504 Gateway Timeout
-
-Reported: 14:25 by monitoring alert ORD-504-HIGH.  Service: orders-api (calls inventory-service).
-Impact: about 25% of order requests returned 504 between 14:20 and 14:48. Roughly 310 customers affected.
-Timeline: 14:20 first 504s. 14:25 alert. 14:31 on-call checks orders-api: healthy. 14:36 inventory-service queries slow (up to 20s).
-14:40 DBA finds missing index on inventory.stock_level after schema migration CHG-7420 (applied 14:15). 14:44 DBA creates the index. 14:48 error rate back to normal.
-Root cause: schema migration CHG-7420 dropped the index used by the stock lookup query; full table scans caused timeouts.
-Actions taken: index recreated at 14:44. Follow-up: add index check to migration checklist; add slow-query alert for inventory-service.
-Status: Resolved at 14:48.

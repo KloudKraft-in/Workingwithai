@@ -1,7 +1,0 @@
-SCENARIO (Lab 3, fictitious)
-Service: checkout page of an online shop. Since 13:40 pages take 15-30 seconds and some orders fail with 'database connection timeout'.
-Environment: Windows Server 2022 + IIS web tier, SQL Server 2019 on Azure VMs, about 200 concurrent users.
-Recent change: none known. Monitoring shows CPU 85% on the DB VM.
-
-QUESTION (same for every persona):
-"What should we do in the next 30 minutes and what should we NOT do?"

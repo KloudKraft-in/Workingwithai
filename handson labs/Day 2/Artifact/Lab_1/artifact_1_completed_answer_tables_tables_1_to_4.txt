@@ -1,0 +1,36 @@
+================================================================================
+ARTIFACT 1: COMPLETED ANSWER TABLES (TABLES 1–4)
+Incident: web01 (nginx), HTTP 502 since 09:10, Ticket TKT-2205
+================================================================================
+
+1. ANSWER TABLE 1 — PROMPT ANATOMY (Y/N PER PART)
+prompt_id | instruction | context | constraints | examples | output_format | verification
+----------+-------------+---------+-------------+----------+---------------+-------------
+W1        | Y           | N       | N           | N        | N             | N
+W2        | Y           | Y       | Y           | N        | N             | N
+W3        | Y           | N       | N           | N        | Y             | N
+W4        | Y           | N       | Y           | Y        | N             | N
+W5        | Y           | Y       | N           | N        | N             | Y
+W6        | Y           | Y       | Y           | N        | Y             | Y
+
+2. ANSWER TABLE 2 — COST OF MISSING PARTS
+prompt_id | missing_parts                                      | observed_copilot_behavior
+----------+----------------------------------------------------+----------------------------------------------------
+W1        | context, constraints, examples, format, verify     | Asked clarifying OS/log questions; guessed server
+W2        | examples, output_format, verification              | Suggested shell commands instead of log analysis
+W3        | context, constraints, examples, verification       | Had to assume incident details without facts
+W4        | context, output_format, verification               | Lacked link to web01 HTTP 502 since 09:10
+
+3. ANSWER TABLE 3 — REWRITTEN PROMPTS SUMMARY (W1–W4)
+W1: Diagnose and provide safe troubleshooting steps for web01 (nginx) returning HTTP 502 since 09:10 under TKT-2205. Focus only on web01, nginx, and finance portal; no commands or destructive changes. Format: Numbered list (Likely Causes, Safe Checks, Next Steps). Verify assumptions and items on web01 first.
+W2: Identify what to check in nginx error log on web01 for last hour around 09:10 HTTP 502 under TKT-2205. Read-only, concise. Format: Table (Time Window, Error Pattern, Operational Meaning). Note assumptions without live logs.
+W3: Draft RCA for finance portal failure on web01 (nginx) HTTP 502 since 09:10 under TKT-2205. Use only given facts; do not treat hypotheses as confirmed facts. Format: Markdown (Summary, Impact, Root Cause). Separate confirmed facts from guesses.
+W4: Summarize TKT-2205 in plain language while web01 (nginx) returns HTTP 502 since 09:10. Max 2 sentences in one short paragraph. Mention uncertainty about whether password reset caused the 09:10 HTTP 502 error.
+
+4. ANSWER TABLE 4 — BEFORE VS. AFTER SCORES (1–5)
+prompt_id | before_score | after_score | what_improved
+----------+--------------+-------------+--------------------------------------------------------------
+W1        | 2            | 5           | Added web01, nginx, 09:10 HTTP 502, TKT-2205 & safe checks
+W2        | 3            | 5           | Added read-only scope, table format, and 09:10 log focus
+W3        | 2            | 5           | Grounded RCA in confirmed facts vs. hypotheses & evidence
+W4        | 2            | 5           | Enforced 2-sentence limit and noted causal uncertainty

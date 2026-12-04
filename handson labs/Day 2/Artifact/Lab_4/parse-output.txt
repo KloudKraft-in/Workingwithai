@@ -1,5 +1,0 @@
-incident_id : INC-3301
-severity    : P1
-status      : Resolved
-actions     : 3
-PARSE OK - machine-readable
